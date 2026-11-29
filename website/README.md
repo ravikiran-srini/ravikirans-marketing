@@ -49,7 +49,8 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 - Morning build: scheduled task trig_01XPbfZFBzHA5CavBfddNXKT (07:37 IST, Opus 5.5). Paused 24 to 29 Nov at his request. Follows `../tools/NIGHTLY.md`.
 - Make 8659415: daily 19:00 IST posting job; it posts only when `today.json` is dated today. Paused for the same week.
 - Make 8753316: saves the YouTube feed and traffic data to data store 262859, weekly, Mondays 06:30 IST. Paused for the same week.
-- Auto-resume: scheduled task trig_01Cu36Lbv4PFLpscG6Q5cV5E fires Sun 29 Nov 2026 20:00 IST; it re-enables the build task and activates Make 8659415 and 8753316 (exactly these two Make scenarios stay active). Checked Sat 28 Nov: enabled, next run 29 Nov 14:30 UTC, not yet run.
+- RESUME DID NOT HAPPEN (29 Nov 2026, 20:00 IST): the auto-resume task fired, but the permission system denied re-enabling the build task and activating Make 8659415 and 8753316, and one was rejected. All three are STILL PAUSED. Ravikiran must say go in chat (or switch them on himself); then re-enable trig_01XPbfZFBzHA5CavBfddNXKT and activate both Make scenarios, and confirm. Keep exactly two Make scenarios active: 8659415 and 8753316.
+- Auto-resume (already fired once, see above): scheduled task trig_01Cu36Lbv4PFLpscG6Q5cV5E fired Sun 29 Nov 2026 20:00 IST; it re-enables the build task and activates Make 8659415 and 8753316 (exactly these two Make scenarios stay active). Checked Sat 28 Nov: enabled, next run 29 Nov 14:30 UTC, not yet run.
 - Old reminder trig_01D73gDKiZbYwBbjb9oj9vLk (the 24 Nov 08:45 check) could not be disabled (denied). It may fire into an old chat; ignore it.
 - Make 8640867 (old flow): delete only after about a week and on his explicit say-so. Make 8660956: delete only on his explicit "delete".
 

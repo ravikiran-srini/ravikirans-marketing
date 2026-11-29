@@ -60,6 +60,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 - Mon 7 Dec 10:00 IST: compare Zernio and LinkedIn analytics post by post for the posts of 30 Nov, 1, 3 and 5 Dec; tell him which to use.
 
 ## Open items (single list; remove a line when done)
+- Study-guide autopilot chat (separate, outside this repo) must be told about the 29 Nov category change: one category per post, Microsoft children by exam code, renamed categories (match by id or slug), new vendors need a menu item. He pastes the message from this chat (29 Nov). Optional: automate menu items for new vendor categories.
 1. His answers pending: rename the signup column to "Signup source" now or with the library (I suggest now); the verified-identity rule fix (see `revision-library.md`); the app plan's open decision (sell in-app now or later); whether to also reduce the ads on other pages.
 2. Items shared with the email chat (personal newsletter link, Signup source rename, captcha add-on, newsletter PDF button, sender name re-test): see `../CROSS-CHAT.md`.
 3. Analytics: choose between Zernio and LinkedIn after the 7 Dec comparison; then decide about a weekly pull into the repo (see `social-and-analytics.md`).

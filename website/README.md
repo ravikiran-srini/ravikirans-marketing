@@ -66,6 +66,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 29 Nov 2026: Fixed headings overlapping the paragraph below (DP-100 and about 140 other posts) with one rule in Additional CSS (see site-facts.md).
 - 28 Nov: two-chat structure agreed: website chat and email chat each write only in their own folder; shared items go in `../CROSS-CHAT.md`; ownership map and repo rules are in `../README.md`. Nothing had been lost in the earlier cross-writing (checked: the email chat's one edit here was kept).
 - 28 Nov: PDFs stay in the public repo, folder `carousels/`; no private repo (he accepted that the email step can be skipped by someone who finds the GitHub link).
 - 28 Nov: "Revision Library" added to the Main Menu and Footer Menu; Facebook, X and the LinkedIn first comment link to the website PDF page, not GitHub (he agreed).

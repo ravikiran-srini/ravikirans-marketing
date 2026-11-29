@@ -22,3 +22,4 @@ Shared by the website chat and the email chat (rules: root `README.md`). Each ch
 | Library pop-up: after a visitor verifies by pop-up they must not be asked for email again on Download (one verified state `rl_ok`; see `website/revision-library.md`) | Website chat | Waiting for Ravikiran's OK. Will touch snippet 10 for library pages only. |
 | Carousel PDFs in the newsletter: PDF button should point to the PDF page on the website | Email chat | Not built. First real PDF Mon 30 Nov. |
 | Gate email sender name "Ravikiran Srinivasulu" and delivery through SES | Website chat | Re-test on a real run (Mon 30 Nov onward). |
+| Check that the morning job saves with a pull --rebase before push (tools/NIGHTLY.md does not say how it pushes) so it never fails or overwrites when a chat pushed first | Website chat | Open. Raised by the email chat 29 Nov; not verified either way. |

@@ -23,3 +23,4 @@ Shared by the website chat and the email chat (rules: root `README.md`). Each ch
 | Carousel PDFs in the newsletter: PDF button should point to the PDF page on the website | Email chat | Not built. First real PDF Mon 30 Nov. |
 | Gate email sender name "Ravikiran Srinivasulu" and delivery through SES | Website chat | Re-test on a real run (Mon 30 Nov onward). |
 | Check that the morning job saves with a pull --rebase before push (tools/NIGHTLY.md does not say how it pushes) so it never fails or overwrites when a chat pushed first | Website chat | Open. Raised by the email chat 29 Nov; not verified either way. |
+| Pop-up (snippet 10): skip it for visitors already verified (gate cookie `rl_ok` or FluentCRM cookie), on all pages; pop-up code reads these only server-side because `rl_ok` is httponly | Email chat | Waiting for Ravikiran's OK. Pairs with the website chat's row on library pop-up signups counting as verified. |

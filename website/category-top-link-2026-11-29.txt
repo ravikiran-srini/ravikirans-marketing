@@ -1,0 +1,5 @@
+29 Nov 2026: added one paragraph near the top of 52 study guides that linked to their category only at the bottom.
+Added after the first intro paragraph: <p data-rk="cat-top">Explore more study guides in the <a href="CATEGORY LINK">CATEGORY NAME</a> category.</p>
+To undo: remove that paragraph (search for data-rk="cat-top") or restore the previous revision in WordPress.
+Post ids: 49067 49049 49031 49008 48991 48972 48945 48902 48841 48828 48814 48800 48784 48763 48758 48746 48725 48714 48679 48665 48651 48636 48604 48570 48579 48554 48532 48515 48487 48410 48367 47425 47352 47306 47305 47273 47226 45890 45850 45796 45743 45648 45591 45543 45368 45483 36822 10831 10816 6872 6693 6028
+Study guides with no category link anywhere (not changed): 48320 48257 45420 45394 45344 45103 45081

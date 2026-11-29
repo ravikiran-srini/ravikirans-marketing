@@ -60,13 +60,13 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 - Mon 7 Dec 10:00 IST: compare Zernio and LinkedIn analytics post by post for the posts of 30 Nov, 1, 3 and 5 Dec; tell him which to use.
 
 ## Open items (single list; remove a line when done)
-- Category clean-up and Study Guides menu by technology > vendor (proposed 29 Nov, waiting for his OK; nothing changed yet): Microsoft posts sit in ~9 categories (Azure Certification, Microsoft 365, Power Platform, Microsoft AI, Dynamics 365, Fabric, Azure, Data Engineering, Artificial Intelligence, Excel, Uncategorized). Plan: parent category Microsoft with the existing ones as children (keep slugs, so no URL breaks), same idea for Google (GCP) and the vendor-neutral groups (DevOps, Blockchain); menu groups (Cloud, AI and Data, Security, DevOps, Business Apps) hold vendor links only.
 1. His answers pending: rename the signup column to "Signup source" now or with the library (I suggest now); the verified-identity rule fix (see `revision-library.md`); the app plan's open decision (sell in-app now or later); whether to also reduce the ads on other pages.
 2. Items shared with the email chat (personal newsletter link, Signup source rename, captcha add-on, newsletter PDF button, sender name re-test): see `../CROSS-CHAT.md`.
 3. Analytics: choose between Zernio and LinkedIn after the 7 Dec comparison; then decide about a weekly pull into the repo (see `social-and-analytics.md`).
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 29 Nov 2026: Categories reorganised by vendor (his OK). Microsoft is now a parent category with children Azure, Microsoft 365, Power Platform, Dynamics 365, Fabric & Data, Microsoft AI, Security (old slugs kept, no URL breaks). GCP renamed Google Cloud. 59 posts re-categorised (list to undo: category-backup-2026-11-29.txt). Study Guides menu is now Technology > Vendor (Cloud, AI & Data, Security, DevOps & Cloud Native, Business Apps, Other). Empty categories left in place: Azure (30), Data Engineering (371), Node.js, Microservices, Cncf; removed Node.js and Microservices from the menu.
 - 29 Nov 2026: Fixed headings overlapping the paragraph below (DP-100 and about 140 other posts) with one rule in Additional CSS (see site-facts.md).
 - 28 Nov: two-chat structure agreed: website chat and email chat each write only in their own folder; shared items go in `../CROSS-CHAT.md`; ownership map and repo rules are in `../README.md`. Nothing had been lost in the earlier cross-writing (checked: the email chat's one edit here was kept).
 - 28 Nov: PDFs stay in the public repo, folder `carousels/`; no private repo (he accepted that the email step can be skipped by someone who finds the GitHub link).

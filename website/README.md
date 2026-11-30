@@ -55,8 +55,8 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 
 ## Scheduled checks (into the website chat; report each to him in 2 lines)
 - Sun 29 Nov 20:30 IST: auto-resume ran; build task and Make 8659415 and 8753316 on; exactly two Make scenarios active; fix by hand if not.
-- Mon 30 Nov 08:30 IST: morning build done (today.json dated 30 Nov and ready, new PDF and cover in `carousels/`, plan.csv row, `library.json` entry); library page and the PDF page show it. Then test the gate with this first real PDF as a logged-out visitor: no email means no PDF from the page or the direct download link.
-- Mon 30 Nov 19:20 IST: Make 8659415 posted (LinkedIn with first comment, Page reshare, Facebook, X), no duplicates; X text under 220 characters with the website link.
+- Mon 30 Nov 08:30 IST: morning build done (today.json dated 30 Nov and ready, new PDF and cover in `carousels/`, plan.csv row, `library.json` entry); library page and the PDF page show it. Then test the gate with this first real PDF as a logged-out visitor: no email means no PDF from the page or the direct download link. NOT yet done (30 Nov 19:20: page fetch was not approved).
+- Mon 30 Nov 19:20 IST: DONE in part (see decisions log 30 Nov 19:20). Still to check by eye: LinkedIn post, first comment, Page reshare, Facebook and X are live once each.
 - Mon 7 Dec 10:00 IST: compare Zernio and LinkedIn analytics post by post for the posts of 30 Nov, 1, 3 and 5 Dec; tell him which to use.
 
 ## Open items (single list; remove a line when done)
@@ -67,6 +67,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 30 Nov 2026 19:20 IST (new chat, repo re-attached): Make 8659415 ran once at 19:00 IST (13:30 UTC), status SUCCESS, 10 operations, about 2.5 minutes, so no duplicate run. Per-module results could not be read (execution detail returns only the status; the Facebook and X modules ignore errors, so a silent failure there is not ruled out). today.json dated 30 Nov (Salesforce). Not done: gate test as logged-out visitor and the library/PDF page check (WebFetch got no approval, not retried). PDF page three-column layout still waiting for his "build it". Next run Tue 1 Dec 19:00 IST.
 - 30 Nov 2026 13:35 IST: chat was compacted; I forgot to say so in the first reply, he pointed it out. Repo re-read and this hub corrected (job state lines). Layout redesign of the PDF page: two mockups shown, he found the two-column one congested and asked to use the space on the right; three-column mockup shown (details in `revision-library.md`). Nothing changed on the site; waiting for "build it".
 - 30 Nov 2026 ~12:30 IST: v2 morning task model changed to Opus 5.5 (his request).
 - 30 Nov 2026 08:30 IST check: the 07:37 build ran (about 9 minutes, run marked succeeded) but pushed nothing: today.json still dated 23 Nov, plan.csv has only its header, no new PDF, library.json empty. Cause unknown (the run cannot be read from here). Told him; waiting for his OK to re-run the build once (the scheduled-task tool only allows running it when he asks). Without a fix the 19:00 post is skipped and Make emails him.

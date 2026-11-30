@@ -46,10 +46,10 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 - When he reports something odd on his phone or site, find the cause, fix it, and tell him what changed in simple words.
 
 ## Jobs and their state
-- Morning build: scheduled task trig_01XPbfZFBzHA5CavBfddNXKT (07:37 IST, Opus 5.5). Paused 24 to 29 Nov at his request. Follows `../tools/NIGHTLY.md`.
+- Morning build: scheduled task trig_01JtcEWfuACEXtkWDD8Stm6X 'Morning carousel build v2' (07:37 IST, Opus 5.5, repo attached with push). Replaces the old task, deleted 30 Nov. Follows `../tools/NIGHTLY.md`; posts only category carousels until about 21 Dec 2026.
 - Make 8659415: daily 19:00 IST posting job; it posts only when `today.json` is dated today. Paused for the same week.
 - Make 8753316: saves the YouTube feed and traffic data to data store 262859, weekly, Mondays 06:30 IST. Paused for the same week.
-- Resume (29 Nov 2026): the auto-resume task did nothing (it woke an old chat and was denied). Fixed by hand from this chat at 20:32 IST: build task enabled, Make 8659415 and 8753316 active, 8640867 and 8660956 off. Do not trust the old chat's note that they are paused.
+- State since 29 Nov 20:32 IST: Make 8659415 and 8753316 active, 8640867 and 8660956 off. Do not trust old notes that say they are paused.
 - Old reminder trig_01D73gDKiZbYwBbjb9oj9vLk (the 24 Nov 08:45 check) could not be disabled (denied). It may fire into an old chat; ignore it.
 - Make 8640867 (old flow): delete only after about a week and on his explicit say-so. Make 8660956: delete only on his explicit "delete".
 
@@ -67,6 +67,8 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 30 Nov 2026 13:35 IST: chat was compacted; I forgot to say so in the first reply, he pointed it out. Repo re-read and this hub corrected (job state lines). Layout redesign of the PDF page: two mockups shown, he found the two-column one congested and asked to use the space on the right; three-column mockup shown (details in `revision-library.md`). Nothing changed on the site; waiting for "build it".
+- 30 Nov 2026 ~12:30 IST: v2 morning task model changed to Opus 5.5 (his request).
 - 30 Nov 2026 08:30 IST check: the 07:37 build ran (about 9 minutes, run marked succeeded) but pushed nothing: today.json still dated 23 Nov, plan.csv has only its header, no new PDF, library.json empty. Cause unknown (the run cannot be read from here). Told him; waiting for his OK to re-run the build once (the scheduled-task tool only allows running it when he asks). Without a fix the 19:00 post is skipped and Make emails him.
 - 30 Nov 2026 09:05 IST re-run (session cse_016zmJ2ULm8xBbFWruyhUyLD) also pushed nothing: repo unchanged at 10:30 IST check (today.json still dated 23 Nov, plan.csv header only, library.json empty, no last-run.md). Cause per the build chat: the cloud run cannot reach ravikirans.com, leanpub.com, youtube.com (proxy 403) and its fetch approvals went unanswered. Fix needs Ravikiran: Settings > Capabilities allow those domains plus img.youtube.com, and automatic approval on task trig_01XPbfZFBzHA5CavBfddNXKT. Today's (YouTube-day, AZ-900 video 53LO_rJz6Es) post drafted by hand in the website chat, shown to him, NOT pushed until he says OK. Check Tue 1 Dec 08:30 IST that the 07:37 build worked.
 - 30 Nov 2026 09:20 IST DECISION (Ravikiran): no YouTube video posts (the video is too old; today's drafted video post is dropped, not pushed). For the next 2 to 3 weeks (review about 21 Dec 2026) post only type `category` (blog category carousel). `tools/NIGHTLY.md` step 2 now says so; `course`, `book`, `youtube` and `post` types are paused. Today's category post is built by hand here (the 07:37 build still cannot reach the sites), previewed to him, pushed only after his OK.

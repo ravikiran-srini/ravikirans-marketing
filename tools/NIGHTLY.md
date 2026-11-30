@@ -8,6 +8,7 @@ Runs every day at about 8 AM IST. Prepares today's LinkedIn post (published by M
    - `items.csv`: courses from `https://ravikirans.com/ravikiran-srinivasulu-udemy-courses/`, books from `https://leanpub.com/u/ravikirans`, videos from the Make data store 262859, key `ytfeed` (the channel's latest uploads as RSS, refreshed daily; read it with the Make tool `data-store-records_list`). If a source cannot be read, skip it.
    - For every new item, check that its exam is still current (vendor exam list or web search). If the exam is retired or replaced, add the row with `skip` = yes. Never delete rows.
 2. **Choose today's item** (IST). Posting days: Mon, Tue, Thu, Sat; other days stop. If `plan.csv` has a row for today, use it. Otherwise choose the type:
+   - **Pause (Ravikiran, 30 Nov 2026, review about 21 Dec 2026): use only type `category`.** Skip the three rules below; do not use `youtube`, `course`, `book` or `post`.
    - `youtube`, `course` and `book` are eligible only if they have an item with `skip` empty and no post of that type in the last 7 days. Never two non-category posts in a row.
    - Among eligible types take the one posted longest ago (never posted first). If none is eligible, use `category`.
    - Within a type take the item posted least recently (never posted first; ties: more posts first for categories). `plan.csv` is the history of what was posted.

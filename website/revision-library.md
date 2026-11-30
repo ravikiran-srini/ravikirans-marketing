@@ -30,6 +30,12 @@ No passwords, keys or tokens in this repo (it is public).
 - 28 Nov: published page shows the empty message to a visitor; unknown PDF address returns 404; phone view clean (no ads).
 - NOT yet tested: the personal `?rlp=` link end to end (key format only; needs the email chat's one-contact test of `{{rl.key}}` inside a link); the sender name; a visitor with no cookie opening the PDF link or download link directly (to do with Monday's first real PDF: it must not return the PDF).
 
+## Open: PDF page layout redesign (30 Nov 2026, mockup stage, NOT built)
+- Wanted: one clean desktop layout, no empty space after any element (gaps only between elements), real first-page cover in book proportions (3:4, dark spine on the left).
+- Latest mockup (his feedback: the two-column version felt congested, use the space on the right): three columns on desktop: cover (about 240px) | title, meta line, description, three link buttons | form card ("Get this PDF free", email, "EMAIL ME THE PDF", small subscribe note). All three columns stretch to the same height; spare space goes between elements inside each column.
+- Phone: cover, then text, then form, stacked.
+- Waiting for his "build it". Then: edit the PDF page output in snippet 12 (and CSS), test as admin, show a screenshot, publish only after his OK.
+
 ## Open: one verified identity (his rule 28 Nov 2026, NOT built)
 - Rule: on the library page and its PDF pages, the pop-up collects the email. After that, Download PDF never asks for an email again, and a download works ONLY after the email is verified. Library only.
 - Gap found in the code: the gate trusts only cookie `rl_ok` (set by its own emailed link or a `?rlp=` link) and `fc_hash_secure` (set when a subscriber opens a newsletter link). A pop-up signup is confirmed by FluentCRM's double opt-in link, which sets neither cookie, so such a person would be asked for their email again on Download. Not checked live: whether the pop-up (snippet 10) already skips library pages or verified visitors.

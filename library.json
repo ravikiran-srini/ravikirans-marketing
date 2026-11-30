@@ -1,1 +1,15 @@
-{"items": []}
+{
+ "items": [
+  {
+   "slug": "2026-11-30-salesforce",
+   "title": "Salesforce exam path: last-minute guide",
+   "category": "Salesforce",
+   "category_slug": "salesforce",
+   "date": "2026-11-30",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-11-30-salesforce-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-11-30-salesforce.pdf",
+   "summary": "Which Salesforce exam to take first, the format and pass mark of three exams, flow types, security layers and common exam mistakes.",
+   "guide_url": "https://ravikirans.com/category/salesforce/"
+  }
+ ]
+}

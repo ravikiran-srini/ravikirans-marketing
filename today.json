@@ -1,13 +1,13 @@
 {
- "date": "2026-11-23",
- "type": "",
- "title": "",
- "url": "",
- "pdf_url": "",
- "image_url": "",
- "post": "",
- "comment": "",
- "facebook": "",
- "x": "",
- "page_text": ""
+ "date": "2026-11-30",
+ "type": "category",
+ "title": "Salesforce exam path: last-minute guide",
+ "url": "https://ravikirans.com/category/salesforce/",
+ "pdf_url": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-11-30-salesforce.pdf",
+ "image_url": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-11-30-salesforce-cover.png",
+ "post": "The Salesforce App Builder pass mark rose from 63% to 73%.\n\nThe exam was refreshed on 21 August for Summer '26, with deeper Flow coverage. If you are planning any Salesforce exam, the path and the format matter as much as the facts. I wrote this for learners who want a quick, clear plan before they book.\n\nInside this 10-page guide:\n- Which exam to take first: Foundations, Administrator, App Builder or a developer exam\n- Questions, time and pass mark for three exams\n- What changed in the App Builder refresh\n- Which flow type fits which scenario\n- Why clicks come before code, and the security layers in order\n- The mistakes that cost marks\n\nWhich Salesforce exam are you preparing for?\n\nStudy guides link in the comments.\n\n#Salesforce #SalesforceCertification",
+ "comment": "Tip: when two answers both work, choose the declarative one. Salesforce exams favour standard features and clicks before code.\n\nFree study guides: https://ravikirans.com/category/salesforce/\nFree PDF: https://ravikirans.com/revision-library/2026-11-30-salesforce/",
+ "facebook": "Planning a Salesforce exam? I made a free 10-page guide covering which exam to take first, the format and pass mark of three exams, what changed in the App Builder refresh, which flow type fits which scenario, and the security layers in order. It also lists the mistakes that cost marks. Which Salesforce exam are you preparing for?\n\nhttps://ravikirans.com/revision-library/2026-11-30-salesforce/\n\n#Salesforce #SalesforceCertification #Trailhead",
+ "x": "Salesforce App Builder pass mark rose from 63% to 73%. Free 10-page exam guide: https://ravikirans.com/revision-library/2026-11-30-salesforce/ #Salesforce #SalesforceCertification #Trailhead",
+ "page_text": "Free Salesforce exam guide: which exam first, formats and pass marks. https://ravikirans.com/revision-library/2026-11-30-salesforce/"
 }

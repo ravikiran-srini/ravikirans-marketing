@@ -165,7 +165,11 @@ if ( ! function_exists( 'rl_sign' ) ) {
 				$more++;
 			}
 		}
-		$udemy = apply_filters( 'rl_udemy_url', home_url( '/ravikiran-srinivasulu-udemy-courses/' ), $it );
+		$udemy_links = array( // Impact affiliate links to Udemy practice-test searches, by category slug. Add one per new category; others use the general link.
+			'azure-certification' => 'https://trk.udemy.com/X4Mj1y',
+			'salesforce'          => 'https://trk.udemy.com/6kYLGE',
+		);
+		$udemy = apply_filters( 'rl_udemy_url', $udemy_links[ $it['category_slug'] ?? '' ] ?? 'https://trk.udemy.com/OYM01K', $it );
 		$out = $css . '<div class="rl-p"><div class="rl-c">';
 		if ( ! empty( $it['cover'] ) ) {
 			$out .= '<img src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '">';

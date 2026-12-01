@@ -158,13 +158,28 @@ if ( ! function_exists( 'rl_sign' ) ) {
 			'mail'  => 'I could not send the email just now. Please try again in a few minutes.',
 			'link'  => 'That link has expired or is not valid. Enter your email to get a new one.',
 		);
-		$css = '<style>.rl-p{display:flex;flex-wrap:wrap;gap:24px;margin:8px 0 24px}.rl-p img{width:210px;max-width:100%;height:auto;border:1px solid #e5e7eb;border-radius:8px;align-self:flex-start}.rl-p-main{flex:1;min-width:240px}.rl-p-meta{color:#6b7280;font-size:.9em;margin:0 0 12px}.rl-p-box{margin:18px 0;padding:16px 18px;border:1px solid #e5e7eb;border-left:4px solid #c8102e;border-radius:8px;background:#fafafa}.rl-p-box input[type=email]{width:100%;max-width:340px;padding:9px 10px;margin:6px 0 10px;border:1px solid #d1d5db;border-radius:6px}.rl-p-btn{display:inline-block;background:#c8102e;color:#fff!important;border:0;border-radius:6px;padding:10px 18px;font-weight:600;text-decoration:none;cursor:pointer}.rl-p-note{font-size:.82em;color:#6b7280;margin:10px 0 0}.rl-p-ok{padding:10px 12px;background:#ecfdf5;border-radius:6px;margin-bottom:10px}.rl-p-bad{padding:10px 12px;background:#fef2f2;border-radius:6px;margin-bottom:10px}.rl-p-links a{margin-right:16px}</style>';
-		$out = $css . '<div class="rl-p">';
+		$css = '<style>.rl-p{display:grid;grid-template-columns:200px minmax(0,1fr) 270px;gap:28px;align-items:stretch;margin:8px 0 24px}.rl-c img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:1px solid #e5e7eb;border-left:14px solid #0b1220;border-radius:4px 8px 8px 4px}.rl-p-main{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0}.rl-p-main p{margin:0}.rl-p-meta{color:#6b7280;font-size:.9em}.rl-p-links{display:flex;flex-direction:column;gap:7px}.rl-p-links a{display:block;border:1px solid #d1d5db;border-radius:6px;padding:9px 14px;text-decoration:none}.rl-p-box{display:flex;flex-direction:column;justify-content:space-between;gap:12px;margin:0;padding:18px;border:1px solid #e5e7eb;border-top:3px solid #c8102e;border-radius:8px;background:#fafafa}.rl-p-box form{display:flex;flex-direction:column;gap:10px}.rl-p-box br{display:none}.rl-p-box label strong{display:block;font-size:1.05em}.rl-p-box input[type=email]{display:block;width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #d1d5db;border-radius:6px}.rl-p-btn{display:block;width:100%;box-sizing:border-box;text-align:center;background:#c8102e;color:#fff!important;border:0;border-radius:6px;padding:11px 18px;font-weight:600;text-decoration:none;cursor:pointer}.rl-p-note{font-size:.82em;color:#6b7280;margin:0}.rl-p-ok{padding:10px 12px;background:#ecfdf5;border-radius:6px}.rl-p-bad{padding:10px 12px;background:#fef2f2;border-radius:6px}@media(max-width:860px){.rl-p{grid-template-columns:minmax(0,1fr);gap:18px}.rl-c img{width:170px}}</style>';
+		$more = 0;
+		foreach ( function_exists( 'rl_items' ) ? rl_items() : array() as $o ) {
+			if ( ( $o['category_slug'] ?? '' ) === ( $it['category_slug'] ?? '-' ) ) {
+				$more++;
+			}
+		}
+		$udemy = apply_filters( 'rl_udemy_url', home_url( '/ravikiran-srinivasulu-udemy-courses/' ), $it );
+		$out = $css . '<div class="rl-p"><div class="rl-c">';
 		if ( ! empty( $it['cover'] ) ) {
 			$out .= '<img src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '">';
 		}
-		$out .= '<div class="rl-p-main"><p class="rl-p-meta">' . esc_html( $it['category'] ?? '' ) . ( ! empty( $it['date'] ) ? ' &middot; ' . esc_html( date_i18n( 'j M Y', strtotime( $it['date'] ) ) ) : '' ) . '</p>';
-		$out .= '<p>' . esc_html( $it['summary'] ?? '' ) . '</p><div class="rl-p-box">';
+		$out .= '</div><div class="rl-p-main"><p class="rl-p-meta">' . esc_html( $it['category'] ?? '' ) . ( ! empty( $it['date'] ) ? ' &middot; ' . esc_html( date_i18n( 'j M Y', strtotime( $it['date'] ) ) ) : '' ) . '</p>';
+		$out .= '<p>' . esc_html( $it['summary'] ?? '' ) . '</p><div class="rl-p-links">';
+		if ( ! empty( $it['guide_url'] ) ) {
+			$out .= '<a href="' . esc_url( $it['guide_url'] ) . '">Read the ' . esc_html( $it['category'] ?? '' ) . ' study guide &rarr;</a>';
+		}
+		$out .= '<a href="' . esc_url( $udemy ) . '" target="_blank" rel="sponsored noopener">Practice tests on Udemy &rarr;</a>';
+		if ( $more > 1 ) {
+			$out .= '<a href="' . esc_url( home_url( '/revision-library/#' . ( $it['category_slug'] ?? '' ) ) ) . '">More PDFs for ' . esc_html( $it['category'] ?? 'this category' ) . ' &rarr;</a>';
+		}
+		$out .= '</div></div><div class="rl-p-box">';
 		if ( $known || 'done' === $flag( 'rl_done' ) || '1' === $flag( 'rl_done' ) ) {
 			if ( '1' === $flag( 'rl_done' ) ) {
 				$out .= '<div class="rl-p-ok">Thank you, you are confirmed and subscribed. Your download starts now.</div><script>setTimeout(function(){location.href=' . wp_json_encode( $dl ) . '},800)</script>';
@@ -182,11 +197,7 @@ if ( ! function_exists( 'rl_sign' ) ) {
 				. '<button type="submit" class="rl-p-btn">Email me the PDF</button>'
 				. '<p class="rl-p-note">Clicking the link in the email confirms your address and subscribes you to my free weekly exam-prep newsletter. Unsubscribe any time. Already on the list? Use the same email.</p></form>';
 		}
-		$out .= '</div><p class="rl-p-links">';
-		if ( ! empty( $it['guide_url'] ) ) {
-			$out .= '<a href="' . esc_url( $it['guide_url'] ) . '">Read the full study guide &rarr;</a>';
-		}
-		$out .= '<a href="' . esc_url( home_url( '/ravikiran-srinivasulu-udemy-courses/' ) ) . '">Practice tests on Udemy &rarr;</a><a href="' . esc_url( home_url( '/revision-library/#' . ( $it['category_slug'] ?? '' ) ) ) . '">More PDFs for ' . esc_html( $it['category'] ?? 'this category' ) . ' &rarr;</a></p></div></div>';
+		$out .= '</div></div>';
 		return $out;
 	}
 

@@ -9,7 +9,7 @@ Shared by the website chat and the email chat (rules: root `README.md`). Each ch
 | Amazon SES, FluentSMTP sending, domain and DNS mail records | Email chat | Gate emails (PDF links) also go through it. |
 | Pop-up: Code Snippets id 10 and Fluent Forms form 3, double opt-in text | Email chat | Website chat changes it only for library pages, after a row here and Ravikiran's OK. |
 | Newsletter content and the personal-link smartcode use in emails | Email chat | The smartcode `{{rl.key}}` itself is provided by the website chat (snippet 12). |
-| Revision Library page, PDF pages, email gate (Code Snippets ids 11 and 12), `library.json` | Website chat | Email chat links to PDF pages `https://ravikirans.com/revision-library/<slug>/`, never to GitHub. |
+| PDF Library page (formerly "Revision Library", renamed 1 Dec 2026), PDF pages, email gate (Code Snippets ids 11 and 12), `library.json` | Website chat | Email chat links to PDF pages `https://ravikirans.com/revision-library/<slug>/`, never to GitHub. The URL did not change; in email wording use "PDF Library". |
 | Morning carousel build, Make posting jobs, LinkedIn/Facebook/X, Zernio, Buffer | Website chat | |
 | WordPress theme, menus, Additional CSS, ads | Website chat | |
 

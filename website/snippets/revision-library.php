@@ -34,9 +34,9 @@ add_shortcode( 'revision_library', function () {
 		$id   = isset( $seen[ $slug ] ) ? '' : ' id="' . esc_attr( $slug ) . '"'; // anchor on the newest book of each category
 		$seen[ $slug ] = true;
 		$page = home_url( '/revision-library/' . rawurlencode( $it['slug'] ?? '' ) . '/' );
-		$out .= '<div class="rl-card"' . $id . '>' . ( ! empty( $it['cover'] ) ? '<a class="rl-bw" href="' . esc_url( $page ) . '"><span class="rl-bk"><img loading="lazy" src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '"></span></a>' : '' )
-			. '<a class="rl-t" href="' . esc_url( $page ) . '">' . esc_html( $it['title'] ?? '' ) . '</a>'
-			. '<a class="rl-btn" href="' . esc_url( $page ) . '">Download PDF</a></div>';
+		$out .= '<div class="rl-card"' . $id . '>' . ( ! empty( $it['cover'] ) ? '<a class="rl-bw" href="' . esc_url( $page ) . '" target="_blank" rel="noopener"><span class="rl-bk"><img loading="lazy" src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '"></span></a>' : '' )
+			. '<a class="rl-t" href="' . esc_url( $page ) . '" target="_blank" rel="noopener">' . esc_html( $it['title'] ?? '' ) . '</a>'
+			. '<a class="rl-btn" href="' . esc_url( $page ) . '" target="_blank" rel="noopener">Download PDF</a></div>';
 	}
 	$out .= '</div>';
 	return $out;
@@ -53,7 +53,7 @@ add_filter( 'the_content', function ( $content ) {
 	foreach ( (array) get_the_category() as $cat ) {
 		if ( isset( $have[ $cat->slug ] ) ) {
 			$url = home_url( '/revision-library/#' . $cat->slug );
-			$box = '<div style="margin:2em 0;padding:18px 20px;border:1px solid #e5e7eb;border-left:4px solid #c8102e;border-radius:8px;background:#fafafa"><strong>Quick Revision</strong><br>Short on time? Get one-page revision PDFs for <strong>' . esc_html( $cat->name ) . '</strong>. <a href="' . esc_url( $url ) . '">Open the PDF Library &rarr;</a></div>';
+			$box = '<div style="margin:2em 0;padding:18px 20px;border:1px solid #e5e7eb;border-left:4px solid #c8102e;border-radius:8px;background:#fafafa"><strong>Quick Revision</strong><br>Short on time? Get one-page revision PDFs for <strong>' . esc_html( $cat->name ) . '</strong>. <a href="' . esc_url( $url ) . '" target="_blank" rel="noopener">Open the PDF Library &rarr;</a></div>';
 			return $content . $box;
 		}
 	}

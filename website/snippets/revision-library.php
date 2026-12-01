@@ -23,27 +23,20 @@ if ( ! function_exists( 'rl_items' ) ) {
 
 add_shortcode( 'revision_library', function () {
 	$items = rl_items();
-	$css = '<style>.rl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:34px 22px;margin:10px 0 24px}.rl-card{display:flex;flex-direction:column;align-items:flex-start;gap:10px;scroll-margin-top:90px}.rl-bw{display:block;perspective:700px;padding:6px 0 6px 8px}.rl-bk{position:relative;display:block;width:128px;transform-style:preserve-3d;transform:rotateY(-24deg);transform-origin:left center;transition:transform .35s ease,box-shadow .35s ease;box-shadow:10px 10px 18px rgba(15,23,42,.28)}.rl-bk:before{content:"";position:absolute;left:0;top:0;width:14px;height:100%;background:linear-gradient(90deg,#050a14,#1b2740);transform:rotateY(90deg);transform-origin:left center}.rl-bw:hover .rl-bk,.rl-bw:focus .rl-bk{transform:rotateY(-6deg);box-shadow:8px 10px 18px rgba(15,23,42,.3)}.rl-bk img{display:block;width:128px;height:auto;aspect-ratio:3/4;object-fit:cover;background:#f3f4f6;border-radius:2px 4px 4px 2px}.rl-t{display:block;max-width:128px;font-size:13px;font-weight:600;line-height:1.35;color:#111;text-decoration:none!important}.rl-btn{display:block;box-sizing:border-box;width:128px;text-align:center;font:600 11px/normal Lato,sans-serif;text-transform:uppercase;letter-spacing:normal;padding:7px 10px;border:0;border-radius:5px;background:#ee0000;color:#fff!important;text-decoration:none!important;cursor:pointer;transition:background-color .18s,color .18s,box-shadow .18s}.rl-btn:hover{background:#fde3e3!important;color:#ee0000!important;box-shadow:inset 0 0 0 2px #ee0000;text-decoration:none!important}@media(max-width:560px){.rl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 12px}.rl-bk,.rl-bk img,.rl-btn{width:132px}.rl-t{max-width:132px}}@media(max-width:380px){.rl-bk,.rl-bk img,.rl-btn{width:112px}.rl-t{max-width:112px}}.rl-empty{padding:28px;border:1px dashed #d1d5db;border-radius:10px;text-align:center;color:#6b7280}</style>';
+	$css = '<style>.rl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:48px 34px;margin:14px 0 30px}.rl-card{display:flex;flex-direction:column;align-items:flex-start;gap:16px;scroll-margin-top:90px}.rl-bw{display:block;perspective:700px;padding:6px 0 6px 8px}.rl-bk{position:relative;display:block;width:128px;transform-style:preserve-3d;transform:rotateY(-24deg);transform-origin:left center;transition:transform .35s ease,box-shadow .35s ease;box-shadow:10px 10px 18px rgba(15,23,42,.28)}.rl-bk:before{content:"";position:absolute;left:0;top:0;width:14px;height:100%;background:linear-gradient(90deg,#050a14,#1b2740);transform:rotateY(90deg);transform-origin:left center}.rl-bw:hover .rl-bk,.rl-bw:focus .rl-bk{transform:rotateY(-6deg);box-shadow:8px 10px 18px rgba(15,23,42,.3)}.rl-bk img{display:block;width:128px;height:auto;aspect-ratio:3/4;object-fit:cover;background:#f3f4f6;border-radius:2px 4px 4px 2px}.rl-t{display:block;max-width:128px;font-size:13px;font-weight:400;line-height:1.5;color:#111;margin-bottom:4px;text-decoration:none!important}.rl-btn{display:block;box-sizing:border-box;width:128px;text-align:center;font:600 11px/normal Lato,sans-serif;text-transform:uppercase;letter-spacing:normal;padding:7px 10px;border:0;border-radius:5px;background:#ee0000;color:#fff!important;text-decoration:none!important;cursor:pointer;transition:background-color .18s,color .18s,box-shadow .18s}.rl-btn:hover{background:#fde3e3!important;color:#ee0000!important;box-shadow:inset 0 0 0 2px #ee0000;text-decoration:none!important}@media(max-width:560px){.rl-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:40px 16px}.rl-bk,.rl-bk img,.rl-btn{width:132px}.rl-t{max-width:132px}}@media(max-width:380px){.rl-bk,.rl-bk img,.rl-btn{width:112px}.rl-t{max-width:112px}}.rl-empty{padding:28px;border:1px dashed #d1d5db;border-radius:10px;text-align:center;color:#6b7280}</style>';
 	if ( ! $items ) {
 		return $css . '<div class="rl-empty"><strong>New PDFs are on the way.</strong><br>Check back soon.</div>';
 	}
-	$groups = array();
-	foreach ( $items as $it ) {
-		$groups[ $it['category_slug'] ?? 'other' ]['name']    = $it['category'] ?? 'Other';
-		$groups[ $it['category_slug'] ?? 'other' ]['items'][] = $it;
-	}
-	uasort( $groups, function ( $a, $b ) { return strcasecmp( $a['name'], $b['name'] ); } );
-	$out = $css;
-	$out .= '<div class="rl-grid">';
-	foreach ( $groups as $slug => $g ) {
-		$first = true;
-		foreach ( $g['items'] as $it ) {
-			$page = home_url( '/revision-library/' . rawurlencode( $it['slug'] ?? '' ) . '/' );
-			$out .= '<div class="rl-card"' . ( $first ? ' id="' . esc_attr( $slug ) . '"' : '' ) . '>' . ( ! empty( $it['cover'] ) ? '<a class="rl-bw" href="' . esc_url( $page ) . '"><span class="rl-bk"><img loading="lazy" src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '"></span></a>' : '' )
-				. '<a class="rl-t" href="' . esc_url( $page ) . '">' . esc_html( $it['title'] ?? '' ) . '</a>'
-				. '<a class="rl-btn" href="' . esc_url( $page ) . '">Download PDF</a></div>';
-			$first = false;
-		}
+	$out = $css . '<div class="rl-grid">';
+	$seen = array();
+	foreach ( $items as $it ) { // rl_items() is already sorted newest first
+		$slug = $it['category_slug'] ?? 'other';
+		$id   = isset( $seen[ $slug ] ) ? '' : ' id="' . esc_attr( $slug ) . '"'; // anchor on the newest book of each category
+		$seen[ $slug ] = true;
+		$page = home_url( '/revision-library/' . rawurlencode( $it['slug'] ?? '' ) . '/' );
+		$out .= '<div class="rl-card"' . $id . '>' . ( ! empty( $it['cover'] ) ? '<a class="rl-bw" href="' . esc_url( $page ) . '"><span class="rl-bk"><img loading="lazy" src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '"></span></a>' : '' )
+			. '<a class="rl-t" href="' . esc_url( $page ) . '">' . esc_html( $it['title'] ?? '' ) . '</a>'
+			. '<a class="rl-btn" href="' . esc_url( $page ) . '">Download PDF</a></div>';
 	}
 	$out .= '</div>';
 	return $out;

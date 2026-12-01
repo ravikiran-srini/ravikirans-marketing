@@ -44,7 +44,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 - Generated drafts first, show a preview, publish only after his explicit OK.
 - Two chats: this one is website, carousel/PDF and Revision Library. Email and SES are in the other.
 - When he reports something odd on his phone or site, find the cause, fix it, and tell him what changed in simple words.
-- Links and buttons open in a NEW tab (`target="_blank" rel="noopener"`; Udemy keeps `sponsored noopener`). His rule 1 Dec 2026. Applied so far to every link and button on the PDF Library page and the PDF pages (snippets 11 and 12) and the Quick Revision box link. Any new link or button added to the library must follow it. Form submit ("Email me the PDF") stays on the same page. Not yet applied: theme menu, blog post content, other pages (waiting for his OK on scope).
+- Link behaviour, whole site (his delegation 1 Dec 2026, after reviewing WCAG G200 and Nielsen Norman guidance): SAME tab by default (menus, buttons, internal links, category and PDF pages, forms). NEW tab only for other websites (Udemy, Leanpub, social, YouTube, his /udemy /coursera /whizlabs /linkedin redirects) and file downloads (links marked `data-newtab`, e.g. the final Download PDF), always with `rel="noopener"` (affiliate links also `sponsored`) and a hidden "(opens in a new tab)" hint for screen readers. Enforced for every page by Code Snippets snippet "Link behaviour (same tab, external in new tab)" = `website/snippets/link-behaviour.php` (it also removes target=_blank from internal links). New buttons and links need no target attribute; only a download link needs `data-newtab`.
 
 ## Jobs and their state
 - Morning build: scheduled task trig_01JtcEWfuACEXtkWDD8Stm6X 'Morning carousel build v2' (07:37 IST, Opus 5.5, repo attached with push). Replaces the old task, deleted 30 Nov. Follows `../tools/NIGHTLY.md`; posts only category carousels until about 21 Dec 2026.
@@ -68,6 +68,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 1 Dec 2026 21:00 IST: he asked me to review best practice for new tabs and apply it site-wide. Result: reversed the earlier "everything in a new tab" rule (it hurts back-button use, piles up tabs, and is discouraged by WCAG G200 and Nielsen Norman); new rule in Standing rules above, applied site-wide by `link-behaviour.php`.
 - 1 Dec 2026 20:45 IST: he asked whether new PDFs get the Udemy affiliate link and layout automatically. Yes now: the link is built from the category name with one Impact base link (deep link `?u=`), the page sorts and lays out every library.json item the same way; no instruction needed in tools/NIGHTLY.md. Replaced the per-category map.
 - 1 Dec 2026 20:30 IST: he signed in to Impact in the built-in browser. Created and tested three Udemy affiliate links (Azure, Salesforce, general) and wired them into the Udemy button by category (snippet 12). New categories need a link added; see `revision-library.md`.
 - 1 Dec 2026 20:15 IST: he wants category-specific Impact affiliate links on the Udemy button. Blocked on him signing in to Impact in the built-in browser (see `revision-library.md`). Open item below kept.

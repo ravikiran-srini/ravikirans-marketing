@@ -34,7 +34,7 @@ No passwords, keys or tokens in this repo (it is public).
 - Wanted: one clean desktop layout, no empty space after any element (gaps only between elements), real first-page cover in book proportions (3:4, dark spine on the left).
 - Latest mockup (his feedback: the two-column version felt congested, use the space on the right): three columns on desktop: cover (about 240px) | title, meta line, description, three link buttons | form card ("Get this PDF free", email, "EMAIL ME THE PDF", small subscribe note). All three columns stretch to the same height; spare space goes between elements inside each column.
 - Phone: cover (about 170px, centered), then title, meta, description, three link buttons, then form card, stacked.
-- Link buttons (same three as today): study guide, Practice tests on Udemy, More PDFs for <category>. Brand red #c8102e for the submit button and the form card's top border.
+- Link buttons (his 1 Dec decisions): (1) study guide, linking to the category page; (2) Practice tests on Udemy, linking to his Udemy AFFILIATE link to a set of practice tests for the category (the exact link or pattern is pending from him); (3) More PDFs for <category>: shown only when the category has at least 2 PDFs in `library.json` (automatic), so with one PDF per category it is hidden. Brand red #c8102e for the submit button and the form card's top border.
 - Shown to him again 1 Dec 2026 17:05 IST (desktop and phone mockups, Salesforce content). Still waiting for his "build it".
 - Waiting for his "build it". Then: edit the PDF page output in snippet 12 (and CSS), test as admin, show a screenshot, publish only after his OK.
 

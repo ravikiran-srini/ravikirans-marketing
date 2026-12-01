@@ -165,11 +165,8 @@ if ( ! function_exists( 'rl_sign' ) ) {
 				$more++;
 			}
 		}
-		$udemy_links = array( // Impact affiliate links to Udemy practice-test searches, by category slug. Add one per new category; others use the general link.
-			'azure-certification' => 'https://trk.udemy.com/X4Mj1y',
-			'salesforce'          => 'https://trk.udemy.com/6kYLGE',
-		);
-		$udemy = apply_filters( 'rl_udemy_url', $udemy_links[ $it['category_slug'] ?? '' ] ?? 'https://trk.udemy.com/OYM01K', $it );
+		// Impact affiliate link (Udemy): one base link, deep-linked with ?u= to a Udemy search for "<category> practice tests". Works for every category, no per-category setup.
+		$udemy = apply_filters( 'rl_udemy_url', 'https://trk.udemy.com/OYM01K?u=' . rawurlencode( 'https://www.udemy.com/courses/search/?q=' . rawurlencode( trim( ( $it['category'] ?? '' ) . ' practice tests' ) ) ), $it );
 		$out = $css . '<div class="rl-p"><div class="rl-c">';
 		if ( ! empty( $it['cover'] ) ) {
 			$out .= '<img src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '">';

@@ -68,6 +68,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 1 Dec 2026 20:45 IST: he asked whether new PDFs get the Udemy affiliate link and layout automatically. Yes now: the link is built from the category name with one Impact base link (deep link `?u=`), the page sorts and lays out every library.json item the same way; no instruction needed in tools/NIGHTLY.md. Replaced the per-category map.
 - 1 Dec 2026 20:30 IST: he signed in to Impact in the built-in browser. Created and tested three Udemy affiliate links (Azure, Salesforce, general) and wired them into the Udemy button by category (snippet 12). New categories need a link added; see `revision-library.md`.
 - 1 Dec 2026 20:15 IST: he wants category-specific Impact affiliate links on the Udemy button. Blocked on him signing in to Impact in the built-in browser (see `revision-library.md`). Open item below kept.
 - 1 Dec 2026 20:05 IST: rule recorded in Standing rules: links and buttons open in a new tab. Done on all library and PDF page links.

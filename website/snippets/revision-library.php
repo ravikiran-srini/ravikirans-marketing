@@ -1,4 +1,4 @@
-/* Revision Library: shortcode [revision_library] + "Quick Revision" box on study guides.
+/* PDF Library (was Revision Library): shortcode [revision_library] + "Quick Revision" box on study guides.
    Data: library.json in the public repo (the nightly job appends to it). */
 if ( ! function_exists( 'rl_items' ) ) {
 	function rl_items() {
@@ -58,9 +58,16 @@ add_filter( 'the_content', function ( $content ) {
 	foreach ( (array) get_the_category() as $cat ) {
 		if ( isset( $have[ $cat->slug ] ) ) {
 			$url = home_url( '/revision-library/#' . $cat->slug );
-			$box = '<div style="margin:2em 0;padding:18px 20px;border:1px solid #e5e7eb;border-left:4px solid #c8102e;border-radius:8px;background:#fafafa"><strong>Quick Revision</strong><br>Short on time? Get one-page revision PDFs for <strong>' . esc_html( $cat->name ) . '</strong>. <a href="' . esc_url( $url ) . '">Open the Revision Library &rarr;</a></div>';
+			$box = '<div style="margin:2em 0;padding:18px 20px;border:1px solid #e5e7eb;border-left:4px solid #c8102e;border-radius:8px;background:#fafafa"><strong>Quick Revision</strong><br>Short on time? Get one-page revision PDFs for <strong>' . esc_html( $cat->name ) . '</strong>. <a href="' . esc_url( $url ) . '">Open the PDF Library &rarr;</a></div>';
 			return $content . $box;
 		}
 	}
 	return $content;
 }, 20 );
+
+// PDF Library page: no visible page heading (kept for screen readers and SEO). Individual PDF pages keep their title.
+add_action( 'wp_head', function () {
+	if ( is_page( 'revision-library' ) && ! get_query_var( 'rl_item' ) ) {
+		echo '<style>.entry-title,article>header h1{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}</style>';
+	}
+} );

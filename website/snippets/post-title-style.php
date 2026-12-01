@@ -4,7 +4,7 @@
    Sizes: 28px desktop, 21px phone. Chosen by Ravikiran 1 Dec 2026 from mockups A-D. Source of truth: website/snippets/. */
 add_action( 'wp_head', function () {
 	echo '<style>'
-		. 'article.post .entry-title,article.post h1.entry-title,article.post h2.entry-title{font-family:Lato,Verdana,sans-serif!important;font-weight:800!important;font-size:28px!important;line-height:1.22!important;text-transform:none!important;color:#0b1220!important;margin:10px 0 14px}'
+		. 'article.post .entry-title,article.post h1.entry-title,article.post h2.entry-title{font-family:inherit!important;font-weight:800!important;font-size:28px!important;line-height:1.22!important;text-transform:none!important;color:#0b1220!important;margin:10px 0 14px}'
 		. 'article.post .entry-title a{font-family:inherit!important;font-weight:inherit!important;font-size:inherit!important;line-height:inherit!important;text-transform:none!important;color:#0b1220!important}'
 		. 'article.post .entry-title:after{content:"";display:block;width:48px;height:3px;background:#ee0000;margin:14px auto 0}'
 		. '@media(max-width:600px){article.post .entry-title,article.post h1.entry-title,article.post h2.entry-title{font-size:21px!important}}'

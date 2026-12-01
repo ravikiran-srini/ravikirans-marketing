@@ -158,7 +158,7 @@ if ( ! function_exists( 'rl_sign' ) ) {
 			'mail'  => 'I could not send the email just now. Please try again in a few minutes.',
 			'link'  => 'That link has expired or is not valid. Enter your email to get a new one.',
 		);
-		$css = '<style>.rl-p{display:grid;grid-template-columns:200px minmax(0,1fr) 270px;gap:28px;align-items:stretch;margin:8px 0 24px}.rl-c img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:1px solid #e5e7eb;border-left:14px solid #0b1220;border-radius:4px 8px 8px 4px}.rl-p-main{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0}.rl-p-main p{margin:0}.rl-p-meta{color:#6b7280;font-size:.9em}.rl-p-links{display:flex;flex-direction:column;gap:7px}.rl-p-links a{display:block;border:1px solid #d1d5db;border-radius:6px;padding:9px 14px;text-decoration:none}.rl-p-box{display:flex;flex-direction:column;justify-content:space-between;gap:12px;margin:0;padding:18px;border:1px solid #e5e7eb;border-top:3px solid #c8102e;border-radius:8px;background:#fafafa}.rl-p-box form{display:flex;flex-direction:column;gap:10px}.rl-p-box br{display:none}.rl-p-box label strong{display:block;font-size:1.05em}.rl-p-box input[type=email]{display:block;width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #d1d5db;border-radius:6px}.rl-p-btn{display:block;width:100%;box-sizing:border-box;text-align:center;background:#c8102e;color:#fff!important;border:0;border-radius:6px;padding:11px 18px;font-weight:600;text-decoration:none;cursor:pointer}.rl-p-note{font-size:.82em;color:#6b7280;margin:0}.rl-p-ok{padding:10px 12px;background:#ecfdf5;border-radius:6px}.rl-p-bad{padding:10px 12px;background:#fef2f2;border-radius:6px}body.rl-item .col-lg-8:has(main){flex:0 0 100%;max-width:100%}body.rl-item .col-lg-8:has(main)~*{display:none}@media(min-width:1000px){.rl-p{grid-template-columns:256px minmax(0,1fr) 300px;align-items:stretch;margin-top:22px}.rl-p-main{justify-content:space-between;gap:14px}.rl-p-main>p+p{font-size:1.05em;line-height:1.75}.rl-p-links{gap:10px}.rl-p-links a{padding:13px 16px}.rl-p-box{justify-content:flex-start;gap:14px}}@media(max-width:999px){.rl-p{grid-template-columns:minmax(0,1fr);gap:18px}.rl-c img{width:240px;max-width:75%}body.rl-item article h1,body.rl-item .entry-title{text-align:left}.rl-p{gap:28px;margin-top:22px}.rl-p-main{gap:18px}.rl-p-main p{line-height:1.7}.rl-p-links{gap:10px}.rl-p-links a{padding:13px 16px}.rl-p-box{padding:22px;gap:16px}.rl-p-box form{gap:14px}.rl-p-note{line-height:1.6}}</style>';
+		$css = '<style>.rl-p{display:grid;grid-template-columns:200px minmax(0,1fr) 270px;gap:28px;align-items:stretch;margin:8px 0 24px}.rl-c img{display:block;width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border:1px solid #e5e7eb;border-left:14px solid #0b1220;border-radius:4px 8px 8px 4px}.rl-p-main{display:flex;flex-direction:column;justify-content:space-between;gap:12px;min-width:0}.rl-p-main p{margin:0}.rl-p-meta{color:#6b7280;font-size:.9em}.rl-p-links{display:flex;flex-direction:column;gap:7px}.rl-p-box{display:flex;flex-direction:column;justify-content:space-between;gap:12px;margin:0;padding:18px;border:1px solid #e5e7eb;border-top:3px solid #c8102e;border-radius:8px;background:#fafafa}.rl-p-box form{display:flex;flex-direction:column;gap:10px}.rl-p-box br{display:none}.rl-p-box label strong{display:block;font-size:1.05em}.rl-p-box input[type=email]{display:block;width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid #d1d5db;border-radius:6px}.rl-b{display:block;box-sizing:border-box;width:100%;text-align:center;font:600 13px/normal Lato,sans-serif;text-transform:uppercase;letter-spacing:normal;padding:11px 18px;border:0;border-radius:6px;background:#ee0000;color:#fff!important;text-decoration:none;cursor:pointer}.rl-b:hover{background:#cc0000}.rl-p-note{font-size:.82em;color:#6b7280;margin:0}.rl-p-ok{padding:10px 12px;background:#ecfdf5;border-radius:6px}.rl-p-bad{padding:10px 12px;background:#fef2f2;border-radius:6px}body.rl-item .col-lg-8:has(main){flex:0 0 100%;max-width:100%}body.rl-item .col-lg-8:has(main)~*{display:none}@media(min-width:1000px){.rl-p{grid-template-columns:256px minmax(0,1fr) 300px;align-items:stretch;margin-top:22px}.rl-p-main{justify-content:space-between;gap:14px}.rl-p-main>p+p{font-size:1.05em;line-height:1.75}.rl-p-links{gap:10px}.rl-p-box{justify-content:flex-start;gap:14px}}@media(max-width:999px){.rl-p{grid-template-columns:minmax(0,1fr);gap:18px}.rl-c img{width:240px;max-width:75%}body.rl-item article h1,body.rl-item .entry-title{text-align:left}.rl-p{gap:28px;margin-top:22px}.rl-p-main{gap:18px}.rl-p-main p{line-height:1.7}.rl-p-links{gap:10px}.rl-p-box{padding:22px;gap:16px}.rl-p-box form{gap:14px}.rl-p-note{line-height:1.6}}</style>';
 		$more = 0;
 		foreach ( function_exists( 'rl_items' ) ? rl_items() : array() as $o ) {
 			if ( ( $o['category_slug'] ?? '' ) === ( $it['category_slug'] ?? '-' ) ) {
@@ -173,18 +173,18 @@ if ( ! function_exists( 'rl_sign' ) ) {
 		$out .= '</div><div class="rl-p-main"><p class="rl-p-meta">' . esc_html( $it['category'] ?? '' ) . ( ! empty( $it['date'] ) ? ' &middot; ' . esc_html( date_i18n( 'j M Y', strtotime( $it['date'] ) ) ) : '' ) . '</p>';
 		$out .= '<p>' . esc_html( $it['summary'] ?? '' ) . '</p><div class="rl-p-links">';
 		if ( ! empty( $it['guide_url'] ) ) {
-			$out .= '<a href="' . esc_url( $it['guide_url'] ) . '">Read the ' . esc_html( $it['category'] ?? '' ) . ' study guide &rarr;</a>';
+			$out .= '<a class="rl-b" href="' . esc_url( $it['guide_url'] ) . '">Read the ' . esc_html( $it['category'] ?? '' ) . ' study guide &rarr;</a>';
 		}
-		$out .= '<a href="' . esc_url( $udemy ) . '" target="_blank" rel="sponsored noopener">Practice tests on Udemy &rarr;</a>';
+		$out .= '<a class="rl-b" href="' . esc_url( $udemy ) . '" target="_blank" rel="sponsored noopener">Practice tests on Udemy &rarr;</a>';
 		if ( $more > 1 ) {
-			$out .= '<a href="' . esc_url( home_url( '/revision-library/#' . ( $it['category_slug'] ?? '' ) ) ) . '">More PDFs for ' . esc_html( $it['category'] ?? 'this category' ) . ' &rarr;</a>';
+			$out .= '<a class="rl-b" href="' . esc_url( home_url( '/revision-library/#' . ( $it['category_slug'] ?? '' ) ) ) . '">More PDFs for ' . esc_html( $it['category'] ?? 'this category' ) . ' &rarr;</a>';
 		}
 		$out .= '</div></div><div class="rl-p-box">';
 		if ( $known || 'done' === $flag( 'rl_done' ) || '1' === $flag( 'rl_done' ) ) {
 			if ( '1' === $flag( 'rl_done' ) ) {
 				$out .= '<div class="rl-p-ok">Thank you, you are confirmed and subscribed. Your download starts now.</div><script>setTimeout(function(){location.href=' . wp_json_encode( $dl ) . '},800)</script>';
 			}
-			$out .= '<a class="rl-p-btn" href="' . esc_url( $dl ) . '">Download PDF</a>';
+			$out .= '<a class="rl-b" href="' . esc_url( $dl ) . '">Download PDF</a>';
 		} else {
 			if ( '1' === $flag( 'rl_sent' ) ) {
 				$out .= '<div class="rl-p-ok"><strong>Check your inbox.</strong> I have emailed you the download link (valid for 7 days). If it is not there in a minute, check spam or promotions.</div>';
@@ -194,7 +194,7 @@ if ( ! function_exists( 'rl_sign' ) ) {
 			$out .= '<form method="post" action="' . esc_url( $url ) . '"><label for="rl_email"><strong>Get this PDF free</strong><br>Enter your email and I will send you the download link.</label><br>'
 				. '<input type="email" id="rl_email" name="rl_email" required placeholder="you@example.com" autocomplete="email">'
 				. '<input type="text" name="rl_website" value="" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px"><br>'
-				. '<button type="submit" class="rl-p-btn">Email me the PDF</button>'
+				. '<button type="submit" class="rl-b">Email me the PDF</button>'
 				. '<p class="rl-p-note">Clicking the link in the email confirms your address and subscribes you to my free weekly exam-prep newsletter. Unsubscribe any time. Already on the list? Use the same email.</p></form>';
 		}
 		$out .= '</div></div>';

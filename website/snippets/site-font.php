@@ -1,19 +1,19 @@
-/* Site font (Code Snippets, name "Site font (Open Sans)", id 22): ONE font for the whole site, Open Sans, self-hosted.
-   File: website/assets/open-sans-latin-wght-normal.woff2, uploaded to the Media Library (wp-content/uploads/2026/12/). Variable font, weights 300-800.
-   Chosen by Ravikiran 1 Dec 2026 (closest free match to Segoe UI; shows on every device because it is hosted on the site).
+/* Site font (Code Snippets, name "Site font (Inter)", id 22): ONE font for the whole site, Inter, self-hosted (same font as the carousel and PDF images, tools/style.css).
+   File: website/assets/inter-latin-wght-normal.woff2, uploaded to the Media Library (wp-content/uploads/2026/12/). Variable font, weights 100-900.
+   Chosen by Ravikiran 1 Dec 2026 (first Open Sans, then changed to Inter to match the carousels; shows on every device because it is hosted on the site).
    The Customizer "Additional CSS" still has old Verdana !important rules (p, h1-h6, td, buttons); this snippet overrides them (higher specificity, printed late)
    instead of editing them. Icon fonts are excluded. Code blocks keep their monospace font. Also allows .woff2 uploads. */
-define( 'RK_FONT_URL', 'https://ravikirans.com/wp-content/uploads/2026/12/open-sans-latin-wght-normal.woff2' );
+define( 'RK_FONT_URL', 'https://ravikirans.com/wp-content/uploads/2026/12/inter-latin-wght-normal.woff2' );
 add_filter( 'upload_mimes', function ( $m ) { $m['woff2'] = 'font/woff2'; return $m; } );
 add_filter( 'wp_check_filetype_and_ext', function ( $d, $file, $name ) {
 	if ( substr( $name, -6 ) === '.woff2' ) { $d['ext'] = 'woff2'; $d['type'] = 'font/woff2'; $d['proper_filename'] = $name; }
 	return $d;
 }, 10, 3 );
 add_action( 'wp_head', function () {
-	$stack = '"Open Sans","Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif';
+	$stack = 'Inter,"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif';
 	echo '<link rel="preload" href="' . esc_url( RK_FONT_URL ) . '" as="font" type="font/woff2" crossorigin>';
 	echo '<style>'
-		. '@font-face{font-family:"Open Sans";font-style:normal;font-weight:300 800;font-display:swap;src:url(' . esc_url( RK_FONT_URL ) . ') format("woff2")}'
+		. '@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(' . esc_url( RK_FONT_URL ) . ') format("woff2")}'
 		. 'html body,html body :where(p,a,li,td,th,label,span,div,h1,h2,h3,h4,h5,h6,button,input,select,textarea,strong,em,small,time,legend,blockquote,figcaption,cite,dt,dd,summary):not(.dashicons):not([class*="icon"]):not([class*="fa-"]):not([class*="material"]):not(code):not(pre)'
 		. ',html body :is(#submit,input.submit,input[type=submit],input[type=button]){font-family:' . $stack . '!important}'
 		. '</style>';

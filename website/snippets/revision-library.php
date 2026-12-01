@@ -70,6 +70,6 @@ add_filter( 'the_content', function ( $content ) {
 // PDF Library page and every PDF page: no visible page heading (kept for screen readers and SEO).
 add_action( 'wp_head', function () {
 	if ( is_page( 'revision-library' ) ) {
-		echo '<style>.entry-title,article>header h1{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}</style>';
+		echo '<style>.col-lg-8:has(main){flex:0 0 100%;max-width:100%}.col-lg-8:has(main)~*{display:none}.entry-title,article>header h1{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}</style>';
 	}
 } );

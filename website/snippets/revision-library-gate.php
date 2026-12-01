@@ -173,18 +173,18 @@ if ( ! function_exists( 'rl_sign' ) ) {
 		$out .= '</div><div class="rl-p-main"><p class="rl-p-meta">' . esc_html( $it['category'] ?? '' ) . ( ! empty( $it['date'] ) ? ' &middot; ' . esc_html( date_i18n( 'j M Y', strtotime( $it['date'] ) ) ) : '' ) . '</p>';
 		$out .= '<p>' . esc_html( $it['summary'] ?? '' ) . '</p><div class="rl-p-links">';
 		if ( ! empty( $it['guide_url'] ) ) {
-			$out .= '<a class="rl-b rl-o" href="' . esc_url( $it['guide_url'] ) . '">Read the ' . esc_html( $it['category'] ?? '' ) . ' study guide</a>';
+			$out .= '<a class="rl-b rl-o" href="' . esc_url( $it['guide_url'] ) . '" target="_blank" rel="noopener">Read the ' . esc_html( $it['category'] ?? '' ) . ' study guide</a>';
 		}
 		$out .= '<a class="rl-b rl-o" href="' . esc_url( $udemy ) . '" target="_blank" rel="sponsored noopener">Practice tests on Udemy</a>';
 		if ( $more > 1 ) {
-			$out .= '<a class="rl-b rl-o" href="' . esc_url( home_url( '/revision-library/#' . ( $it['category_slug'] ?? '' ) ) ) . '">More PDFs for ' . esc_html( $it['category'] ?? 'this category' ) . '</a>';
+			$out .= '<a class="rl-b rl-o" href="' . esc_url( home_url( '/revision-library/#' . ( $it['category_slug'] ?? '' ) ) ) . '" target="_blank" rel="noopener">More PDFs for ' . esc_html( $it['category'] ?? 'this category' ) . '</a>';
 		}
 		$out .= '</div></div><div class="rl-p-box">';
 		if ( $known || 'done' === $flag( 'rl_done' ) || '1' === $flag( 'rl_done' ) ) {
 			if ( '1' === $flag( 'rl_done' ) ) {
 				$out .= '<div class="rl-p-ok">Thank you, you are confirmed and subscribed. Your download starts now.</div><script>setTimeout(function(){location.href=' . wp_json_encode( $dl ) . '},800)</script>';
 			}
-			$out .= '<a class="rl-b" href="' . esc_url( $dl ) . '">Download PDF</a>';
+			$out .= '<a class="rl-b" href="' . esc_url( $dl ) . '" target="_blank" rel="noopener">Download PDF</a>';
 		} else {
 			if ( '1' === $flag( 'rl_sent' ) ) {
 				$out .= '<div class="rl-p-ok"><strong>Check your inbox.</strong> I have emailed you the download link (valid for 7 days). If it is not there in a minute, check spam or promotions.</div>';

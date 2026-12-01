@@ -44,6 +44,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 - Generated drafts first, show a preview, publish only after his explicit OK.
 - Two chats: this one is website, carousel/PDF and Revision Library. Email and SES are in the other.
 - When he reports something odd on his phone or site, find the cause, fix it, and tell him what changed in simple words.
+- Links and buttons open in a NEW tab (`target="_blank" rel="noopener"`; Udemy keeps `sponsored noopener`). His rule 1 Dec 2026. Applied so far to every link and button on the PDF Library page and the PDF pages (snippets 11 and 12) and the Quick Revision box link. Any new link or button added to the library must follow it. Form submit ("Email me the PDF") stays on the same page. Not yet applied: theme menu, blog post content, other pages (waiting for his OK on scope).
 
 ## Jobs and their state
 - Morning build: scheduled task trig_01JtcEWfuACEXtkWDD8Stm6X 'Morning carousel build v2' (07:37 IST, Opus 5.5, repo attached with push). Replaces the old task, deleted 30 Nov. Follows `../tools/NIGHTLY.md`; posts only category carousels until about 21 Dec 2026.
@@ -67,6 +68,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 1 Dec 2026 20:05 IST: rule recorded in Standing rules: links and buttons open in a new tab. Done on all library and PDF page links.
 - 1 Dec 2026 19:55 IST: PDF Library sorted newest first across all categories; book titles no longer bold; more space between books, cover, title and button, desktop and phone (snippet 11).
 - 1 Dec 2026 19:45 IST: PDF Library page redesigned as a bookshelf: no category headings, smaller 3D-tilted covers, smaller buttons, full width, 2 per row on phone (snippet 11). Details in `revision-library.md`.
 - 1 Dec 2026 19:35 IST: study guide and Udemy buttons: white fill, black text, red outline at rest; solid red on hover; arrows removed from the labels (all three link buttons). Replaces the pink version. Class `rl-b rl-o` in snippet 12.

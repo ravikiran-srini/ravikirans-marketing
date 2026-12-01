@@ -65,9 +65,9 @@ add_filter( 'the_content', function ( $content ) {
 	return $content;
 }, 20 );
 
-// PDF Library page: no visible page heading (kept for screen readers and SEO). Individual PDF pages keep their title.
+// PDF Library page and every PDF page: no visible page heading (kept for screen readers and SEO).
 add_action( 'wp_head', function () {
-	if ( is_page( 'revision-library' ) && ! get_query_var( 'rl_item' ) ) {
+	if ( is_page( 'revision-library' ) ) {
 		echo '<style>.entry-title,article>header h1{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}</style>';
 	}
 } );

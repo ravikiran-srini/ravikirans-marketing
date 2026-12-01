@@ -10,6 +10,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-11-30-salesforce.pdf",
    "summary": "Which Salesforce exam to take first, the format and pass mark of three exams, flow types, security layers and common exam mistakes.",
    "guide_url": "https://ravikirans.com/category/salesforce/"
+  },
+  {
+   "slug": "2026-12-01-azure-certification",
+   "title": "Microsoft Azure exams after the 2026 retirements",
+   "category": "Microsoft Azure",
+   "category_slug": "azure-certification",
+   "date": "2026-12-01",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-01-azure-certification-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-01-azure-certification.pdf",
+   "summary": "Which Azure exams retired in 2026 and which are current, the exam path, format and scoring, Microsoft Learn access during exams, and key AZ-900 and AZ-104 topics.",
+   "guide_url": "https://ravikirans.com/category/azure-certification/"
   }
  ]
 }

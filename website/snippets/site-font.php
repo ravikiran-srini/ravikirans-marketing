@@ -20,6 +20,6 @@ add_action( 'wp_head', function () {
 		. 'html body{font-size:17px}'
 		. 'html body :is(.entry-content p,.entry-content li,.entry-content td,.entry-content th,.navigation a,.main-navigation a,.widget a,.widget p,.widget li,.entry-categories a){font-size:17px}'
 		. 'html body :is(.entry-meta time,time){font-size:13px}'
-		. 'html body :is(.rl-b,.rl-btn,button.rl-b,.rl-t){font-size:14px}'
+		. 'html body :is(.rl-b,button.rl-b,.rl-t){font-size:14px}html body .rl-btn{font-size:12px}'
 		. '</style>';
 }, 999 );

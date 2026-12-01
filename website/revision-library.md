@@ -32,11 +32,11 @@ No passwords, keys or tokens in this repo (it is public).
 
 ## PDF page layout (LIVE since 1 Dec 2026, built on his "implement both")
 - Desktop (wider than 860px): three columns, cover (200px, real first page, 3:4, dark 14px spine on the left) | meta line, description, link buttons | form card (red top border). Equal height, spare space between elements. Body class `rl-item` (added by snippet 12 on PDF pages) makes the content full width and hides the empty sidebar column. The theme's page title stays above, centred (theme output, not moved).
-- Phone: one column: cover (170px, left-aligned), meta, description, link buttons, form card. Checked at 390px: no sideways scroll.
+- Phone: one column: cover (240px, at most 75% of the width, left-aligned; his 1 Dec request, was 170px), page title left-aligned on phones (desktop stays centred), meta, description, link buttons, form card. Checked at 390px: no sideways scroll.
 - Link buttons: "Read the <category> study guide" (category page), "Practice tests on Udemy" (opens in a new tab, rel sponsored; target comes from the filter `rl_udemy_url`, default his Udemy courses page), "More PDFs for <category>" only when the category has 2 or more PDFs in `library.json`.
 - Library page on phones (up to 560px wide): each card is a row, 120px cover beside title, date and Download button (was a full-width 358x477 cover; fixed 1 Dec 2026 in snippet 11, commit c9de42f). Desktop cards unchanged.
 - PENDING from him: his Udemy affiliate link (one link, or one example if it differs per category). Then set it in snippet 12 (default value of `rl_udemy_url`, or a pattern from the category).
-- Source `snippets/revision-library-gate.php` at commit c6e77b5; Code Snippets id 12 saved with it (1 Dec 2026 about 17:30 IST). Logged-out check: pages 200, no PHP errors, form shown, `?rl_get=1` without the emailed link redirects (no PDF).
+- Source `snippets/revision-library-gate.php` at commit 7422c3a; Code Snippets id 12 saved with it (1 Dec 2026 about 17:30 IST). Logged-out check: pages 200, no PHP errors, form shown, `?rl_get=1` without the emailed link redirects (no PDF).
 
 ## Open: one verified identity (his rule 28 Nov 2026, NOT built)
 - Rule: on the library page and its PDF pages, the pop-up collects the email. After that, Download PDF never asks for an email again, and a download works ONLY after the email is verified. Library only.

@@ -67,6 +67,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 1 Dec 2026 19:45 IST: PDF Library page redesigned as a bookshelf: no category headings, smaller 3D-tilted covers, smaller buttons, full width, 2 per row on phone (snippet 11). Details in `revision-library.md`.
 - 1 Dec 2026 19:35 IST: study guide and Udemy buttons: white fill, black text, red outline at rest; solid red on hover; arrows removed from the labels (all three link buttons). Replaces the pink version. Class `rl-b rl-o` in snippet 12.
 - 1 Dec 2026 19:25 IST: study guide and Udemy buttons now the inverse of the red buttons: pink with red outline at rest, solid red on hover (replaces the white outlined style). Class `rl-b rl-o` in snippet 12.
 - 1 Dec 2026 19:20 IST: no visible heading on any PDF page either (the PDF title above the cover); heading stays in the page for screen readers and SEO. Snippet 11 `wp_head` rule now covers all of `/revision-library/`.

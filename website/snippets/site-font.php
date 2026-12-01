@@ -16,5 +16,10 @@ add_action( 'wp_head', function () {
 		. '@font-face{font-family:Inter;font-style:normal;font-weight:100 900;font-display:swap;src:url(' . esc_url( RK_FONT_URL ) . ') format("woff2")}'
 		. 'html body,html body :where(p,a,li,td,th,label,span,div,h1,h2,h3,h4,h5,h6,button,input,select,textarea,strong,em,small,time,legend,blockquote,figcaption,cite,dt,dd,summary):not(.dashicons):not([class*="icon"]):not([class*="fa-"]):not([class*="material"]):not(code):not(pre)'
 		. ',html body :is(#submit,input.submit,input[type=submit],input[type=button]){font-family:' . $stack . '!important}'
+		/* Text size +1px (Inter looks smaller than Verdana): body and reading text 17px, small items +1px. Headings keep their own sizes. */
+		. 'html body{font-size:17px}'
+		. 'html body :is(.entry-content p,.entry-content li,.entry-content td,.entry-content th,.navigation a,.main-navigation a,.widget a,.widget p,.widget li,.entry-categories a){font-size:17px}'
+		. 'html body :is(.entry-meta time,time){font-size:13px}'
+		. 'html body :is(.rl-b,.rl-btn,button.rl-b,.rl-t){font-size:14px}'
 		. '</style>';
 }, 999 );

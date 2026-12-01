@@ -67,6 +67,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 1 Dec 2026 18:00 IST: he asked for subtle extra spacing on phones. Done in snippet 12 (CSS inside the 860px media query; details in `revision-library.md`), checked at 390px.
 - 1 Dec 2026 17:50 IST: from his phone: PDF page cover bigger (now 240px) and heading left-aligned on phones. Live in snippet 12 (commit 7422c3a); checked at 390px. Not changed: the round scroll-to-top button of the plugin overlaps content at the bottom right on phones (his screenshot); not raised by him.
 - 1 Dec 2026 17:40 IST: he reported on his phone that library page covers looked huge while the PDF page cover was small. Cause: single-column cards used the full width. Fixed in snippet 11 (small cover beside the text on phones); checked at 390px and desktop.
 - 1 Dec 2026 ~17:30 IST: he said implement both. Built and live on snippet 12 (details in `revision-library.md`): three-column desktop, stacked phone, cover left, full width (empty sidebar hidden), two buttons, "More PDFs" hidden until a category has 2+ PDFs. Checked desktop and 390px phone in the built-in browser and as a logged-out visitor. Direct download link without email redirects (part of the 30 Nov gate test: done; the full email-to-PDF flow was not re-run). Waiting for his Udemy affiliate link. Old open-item wording about the layout "waiting for build it" is obsolete.

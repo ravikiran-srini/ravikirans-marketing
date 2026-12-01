@@ -55,7 +55,7 @@ Pop-up form is Fluent Forms form 3 with hidden field `signup_page` = `{embed_pos
 ## Rename to PDF Library (1 Dec 2026)
 - Visible name is now "PDF Library": main and footer menu items, page title, and the link text in the study guide Quick Revision box. URL stays `/revision-library/` (emails, carousels and PDF links keep working), so do not change the slug. Internal names (snippet names, shortcode `[revision_library]`, smartcode label) are unchanged.
 - Page content is only the shortcode (no intro text). The page heading is hidden visually by a `wp_head` rule in snippet 11 (still there for screen readers and SEO); the same hidden-heading rule covers every PDF page (his request 1 Dec 2026, 19:17 IST: no heading on any PDF page).
-- Main menu order: My Udemy Courses, Study Guides, PDF Library, Resources, Contact.
+- Main menu order: Udemy Courses, Study Guides, PDF Library, Resources, Contact.
 
 ## PDF Library page layout: bookshelf (LIVE 1 Dec 2026, 19:45 IST)
 - No category headings, no date line, no intro. One grid of books grouped by category (alphabetical), full page width (sidebar hidden by a `wp_head` rule in snippet 11). Each book: small cover (128px wide, 112px on very narrow phones) with a 3D tilt (CSS `perspective` + `rotateY(-24deg)`, straightens on hover, soft shadow), title in 13px bold black, small red "Download PDF" button (11px, padding 7px 10px, same colours and hover as the other red buttons, `.rl-btn`). Phone: 2 books per row.

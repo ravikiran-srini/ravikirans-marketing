@@ -67,6 +67,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 1 Dec 2026 18:45 IST: he asked for one button format everywhere, the one on "Email me the PDF". Applied to all library and PDF page buttons (details in `revision-library.md`); computed styles checked identical on the PDF page and the library page. Description text on desktop made slightly larger so the text column's gaps stay even (about 40px) while all three columns still start and end level. Other site buttons not touched; asked him whether to match them.
 - 1 Dec 2026 18:25 IST: he asked that all three desktop columns start and end level. Done in snippet 12 (cover column 256px, text column spread top to bottom, three columns only from 1000px wide; details in `revision-library.md`). Phone unchanged (verified).
 - 1 Dec 2026 18:10 IST: he said the desktop PDF page was badly spaced (big empty gaps, none where needed). Cause: columns stretched with space-between. Fixed in snippet 12 (desktop-only media query, details in `revision-library.md`); checked at 1300px and 1000px; phone layout verified unchanged.
 - 1 Dec 2026 18:00 IST: he asked for subtle extra spacing on phones. Done in snippet 12 (CSS inside the 860px media query; details in `revision-library.md`), checked at 390px.

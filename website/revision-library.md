@@ -30,13 +30,12 @@ No passwords, keys or tokens in this repo (it is public).
 - 28 Nov: published page shows the empty message to a visitor; unknown PDF address returns 404; phone view clean (no ads).
 - NOT yet tested: the personal `?rlp=` link end to end (key format only; needs the email chat's one-contact test of `{{rl.key}}` inside a link); the sender name; a visitor with no cookie opening the PDF link or download link directly (to do with Monday's first real PDF: it must not return the PDF).
 
-## Open: PDF page layout redesign (30 Nov 2026, mockup stage, NOT built)
-- Wanted: one clean desktop layout, no empty space after any element (gaps only between elements), real first-page cover in book proportions (3:4, dark spine on the left).
-- Latest mockup (his feedback: the two-column version felt congested, use the space on the right): three columns on desktop: cover (about 240px) | title, meta line, description, three link buttons | form card ("Get this PDF free", email, "EMAIL ME THE PDF", small subscribe note). All three columns stretch to the same height; spare space goes between elements inside each column.
-- Phone: cover (about 170px, left-aligned, his 1 Dec request), then title, meta, description, three link buttons, then form card, stacked.
-- Link buttons (his 1 Dec decisions): (1) study guide, linking to the category page; (2) Practice tests on Udemy, linking to his Udemy AFFILIATE link to a set of practice tests for the category (the exact link or pattern is pending from him); (3) More PDFs for <category>: shown only when the category has at least 2 PDFs in `library.json` (automatic), so with one PDF per category it is hidden. Brand red #c8102e for the submit button and the form card's top border.
-- Shown to him again 1 Dec 2026 17:05 IST (desktop and phone mockups, Salesforce content). Still waiting for his "build it".
-- Waiting for his "build it". Then: edit the PDF page output in snippet 12 (and CSS), test as admin, show a screenshot, publish only after his OK.
+## PDF page layout (LIVE since 1 Dec 2026, built on his "implement both")
+- Desktop (wider than 860px): three columns, cover (200px, real first page, 3:4, dark 14px spine on the left) | meta line, description, link buttons | form card (red top border). Equal height, spare space between elements. Body class `rl-item` (added by snippet 12 on PDF pages) makes the content full width and hides the empty sidebar column. The theme's page title stays above, centred (theme output, not moved).
+- Phone: one column: cover (170px, left-aligned), meta, description, link buttons, form card. Checked at 390px: no sideways scroll.
+- Link buttons: "Read the <category> study guide" (category page), "Practice tests on Udemy" (opens in a new tab, rel sponsored; target comes from the filter `rl_udemy_url`, default his Udemy courses page), "More PDFs for <category>" only when the category has 2 or more PDFs in `library.json`.
+- PENDING from him: his Udemy affiliate link (one link, or one example if it differs per category). Then set it in snippet 12 (default value of `rl_udemy_url`, or a pattern from the category).
+- Source `snippets/revision-library-gate.php` at commit c6e77b5; Code Snippets id 12 saved with it (1 Dec 2026 about 17:30 IST). Logged-out check: pages 200, no PHP errors, form shown, `?rl_get=1` without the emailed link redirects (no PDF).
 
 ## Open: one verified identity (his rule 28 Nov 2026, NOT built)
 - Rule: on the library page and its PDF pages, the pop-up collects the email. After that, Download PDF never asks for an email again, and a download works ONLY after the email is verified. Library only.

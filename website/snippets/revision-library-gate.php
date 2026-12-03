@@ -172,7 +172,7 @@ if ( ! function_exists( 'rl_sign' ) ) {
 			$out .= '<img src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '">';
 		}
 		$out .= '</div><div class="rl-p-main' . ( ( ( ! empty( $it['guide_url'] ) ? 1 : 0 ) + 1 + ( $more > 1 ? 1 : 0 ) ) > 2 ? ' rl-l3' : '' ) . '"><p class="rl-p-meta">' . esc_html( $it['category'] ?? '' ) . ( ! empty( $it['date'] ) ? ' &middot; ' . esc_html( date_i18n( 'j M Y', strtotime( $it['date'] ) ) ) : '' ) . '</p>';
-		$out .= '<p>' . esc_html( wp_trim_words( $it['summary'] ?? '', 32, '…' ) ) . '</p><div class="rl-p-links">'; // safety net; the CSS also cuts the text to 5 lines (4 with three buttons) with an ellipsis
+		$out .= '<p>' . esc_html( wp_trim_words( $it['summary'] ?? '', 40, '…' ) ) . '</p><div class="rl-p-links">'; // safety net; the CSS also cuts the text to 5 lines (4 with three buttons) with an ellipsis
 		if ( ! empty( $it['guide_url'] ) ) {
 			$out .= '<a class="rl-b rl-o" href="' . esc_url( $it['guide_url'] ) . '">Read the ' . esc_html( $it['category'] ?? '' ) . ' study guide</a>';
 		}

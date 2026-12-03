@@ -21,6 +21,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-01-azure-certification.pdf",
    "summary": "Which Azure exams retired in 2026 and which are current, the exam path, format and scoring, Microsoft Learn access during exams, and key AZ-900 and AZ-104 topics.",
    "guide_url": "https://ravikirans.com/category/azure-certification/"
+  },
+  {
+   "slug": "2026-12-03-oracle",
+   "title": "Oracle OCI exams in 2026: what changed",
+   "category": "Oracle",
+   "category_slug": "oracle",
+   "date": "2026-12-03",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-03-oracle-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-03-oracle.pdf",
+   "summary": "The 2026 changes to Oracle OCI certifications, current exams and codes, validity and retake rules, and the core OCI topics: regions and fault domains, IAM policies, network gateways and Object Storage tiers.",
+   "guide_url": "https://ravikirans.com/category/oracle/"
   }
  ]
 }

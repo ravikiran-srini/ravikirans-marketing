@@ -172,7 +172,7 @@ if ( ! function_exists( 'rl_sign' ) ) {
 			$out .= '<img src="' . esc_url( $it['cover'] ) . '" alt="' . esc_attr( $it['title'] ?? '' ) . '">';
 		}
 		$out .= '</div><div class="rl-p-main"><p class="rl-p-meta">' . esc_html( $it['category'] ?? '' ) . ( ! empty( $it['date'] ) ? ' &middot; ' . esc_html( date_i18n( 'j M Y', strtotime( $it['date'] ) ) ) : '' ) . '</p>';
-		$out .= '<p>' . esc_html( $it['summary'] ?? '' ) . '</p><div class="rl-p-links">';
+		$out .= '<p>' . esc_html( wp_trim_words( $it['summary'] ?? '', 25, '…' ) ) . '</p><div class="rl-p-links">'; // safety net: the layout needs at most 25 words
 		if ( ! empty( $it['guide_url'] ) ) {
 			$out .= '<a class="rl-b rl-o" href="' . esc_url( $it['guide_url'] ) . '">Read the ' . esc_html( $it['category'] ?? '' ) . ' study guide</a>';
 		}

@@ -32,6 +32,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-03-oracle.pdf",
    "summary": "What changed in Oracle OCI certifications for 2026: current exams and codes, validity and retake rules, and the core OCI topics from regions and IAM to networking, storage and monitoring that every exam builds on, with a clear order for what to study first. Includes the official Oracle links and a one-page revision checklist.",
    "guide_url": "https://ravikirans.com/category/oracle/"
+  },
+  {
+   "slug": "2026-12-05-red-hat",
+   "title": "Red Hat certifications in 2026: the new five-track map",
+   "category": "Red Hat",
+   "category_slug": "red-hat",
+   "date": "2026-12-05",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-05-red-hat-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-05-red-hat.pdf",
+   "summary": "A map of the Red Hat certification system after the May 2026 changes: the five tracks and five levels, what an RHCA now takes, the exams and electives in the Enterprise Linux, Ansible, OpenShift, Cloud-native and AI tracks, which exams were renamed or retired, how every exam is marked, and the three ways to renew. Ends with a one-page revision list.",
+   "guide_url": "https://ravikirans.com/category/red-hat/"
   }
  ]
 }

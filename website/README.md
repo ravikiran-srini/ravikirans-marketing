@@ -69,6 +69,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 4. Verify on Wed 2 Dec whether Make emails "Daily LinkedIn post skipped" on non-posting days.
 
 ## Decisions log (dated, newest first)
+- 7 Dec 2026 10:00 IST: Zernio vs LinkedIn analytics comparison NOT done: this session has no browser to his computer (built-in browser tools missing, Chrome extension not connected). Still open; run when he opens a session with the desktop app connected and asks.
 - 6 Dec 2026 14:50 IST (new chat, repo attached): he asked why his LinkedIn posts get little traction. Read the live posts and analytics in the built-in browser; findings and the five proposals are saved (open item 3 and `social-and-analytics.md`). Nothing changed on the site, in `tools/NIGHTLY.md` or in Make; waiting for his choice.
 - 1 Dec 2026 21:30 IST: post titles restyled (his pick, option A from mockups A to D; D, a dark header panel, was rejected as odd on a white page): bold 800, larger, dark navy, normal case, short red bar under the title, centred; category (red, bold) and date unchanged. Posts only, single and lists. Code Snippets snippet id 21 "Post title style" = `website/snippets/post-title-style.php`.
 - 1 Dec 2026 evening: his feedback: phone title slightly too big, and single post page looked different from the lists. Cause: site CSS forces h1 font (Verdana 700) and h2.entry-title 31px with !important. Fix: same !important style for single and list; 28px desktop, 21px phone.

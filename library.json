@@ -43,6 +43,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-05-red-hat.pdf",
    "summary": "A map of the Red Hat certification system after the May 2026 changes: the five tracks and five levels, what an RHCA now takes, the exams and electives in the Enterprise Linux, Ansible, OpenShift, Cloud-native and AI tracks, which exams were renamed or retired, how every exam is marked, and the three ways to renew. Ends with a one-page revision list.",
    "guide_url": "https://ravikirans.com/category/red-hat/"
+  },
+  {
+   "slug": "2026-12-07-servicenow",
+   "title": "ServiceNow CIS exams in 2026: the implementation specialist field guide",
+   "category": "ServiceNow",
+   "category_slug": "servicenow",
+   "date": "2026-12-07",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-07-servicenow-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-07-servicenow.pdf",
+   "summary": "A field guide to the ServiceNow Certified Implementation Specialist exams in 2026: the CIS exams by product area, booking through ServiceNow University and Pearson VUE, why CIS-Data Foundations comes before CIS-ITSM, using domain weights from CIS-EM, CIS-HAM and CIS-SIR to plan study time, assets versus CIs, and how delta exams keep a certification. Ends with a revision list.",
+   "guide_url": "https://ravikirans.com/category/servicenow/"
   }
  ]
 }

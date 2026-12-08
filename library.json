@@ -54,6 +54,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-07-servicenow.pdf",
    "summary": "A field guide to the ServiceNow Certified Implementation Specialist exams in 2026: the CIS exams by product area, booking through ServiceNow University and Pearson VUE, why CIS-Data Foundations comes before CIS-ITSM, using domain weights from CIS-EM, CIS-HAM and CIS-SIR to plan study time, assets versus CIs, and how delta exams keep a certification. Ends with a revision list.",
    "guide_url": "https://ravikirans.com/category/servicenow/"
+  },
+  {
+   "slug": "2026-12-08-palo-alto-networks",
+   "title": "Palo Alto Networks exams in 2026: certification and firewall guide",
+   "category": "Palo Alto Networks",
+   "category_slug": "palo-alto-networks",
+   "date": "2026-12-08",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-08-palo-alto-networks-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-08-palo-alto-networks.pdf",
+   "summary": "A guide to the Palo Alto Networks exams in 2026: the 22 certifications by level, track and price, which exam to take after the PCNSE, the 860 pass mark, retake waits and renewal, domain weights for four exams, and the firewall logic behind them: rule matching, zones, App-ID and NAT. Ends with a one-page revision list.",
+   "guide_url": "https://ravikirans.com/category/palo-alto-networks/"
   }
  ]
 }

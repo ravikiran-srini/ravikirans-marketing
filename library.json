@@ -76,6 +76,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-10-splunk.pdf",
    "summary": "A guide to the Splunk certification exams in 2026: the 8 current exams by level, questions, time and prerequisites, booking through Cisco, the $130 fee, retake waits and renewal, the Core Certified User blueprint, and the SPL rules behind the exams: Boolean order, case, time modifiers, top, stats, sort, dedup and lookups. Ends with a one-page revision list.",
    "guide_url": "https://ravikirans.com/category/splunk/"
+  },
+  {
+   "slug": "2026-12-12-gcp",
+   "title": "Google Cloud exams in 2026: certification and IAM guide",
+   "category": "Google Cloud",
+   "category_slug": "gcp",
+   "date": "2026-12-12",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-12-gcp-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-12-gcp.pdf",
+   "summary": "A guide to the Google Cloud certification exams in 2026: the 15 current exams by level, which one to take first, fees, time, retake waits and renewal, the new Agentic Architect exam, the resource hierarchy and IAM inheritance, basic, predefined and custom roles, choosing compute and databases, gcloud and storage classes. Ends with a one-page revision list.",
+   "guide_url": "https://ravikirans.com/category/gcp/"
   }
  ]
 }

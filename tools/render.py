@@ -1,6 +1,7 @@
 """Render a carousel PDF from a JSON spec.
 Usage: python3 tools/render.py spec.json out.pdf [--png-dir DIR]
 Spec: {"label": "Red Hat", "cta": "ravikirans.com/category/red-hat", "slides": [...]}
+Optional "card": true makes slide 1 a single-image post card (no page counter, swipe hint or progress bar); only its PNG is used.
 Slide types: cover, stat, cards, steps, code, page, cta (cta is always last and is added automatically).
 A page slide is a dense study page: {"type":"page","kicker":"small label","title":"...","blocks":[...]} with blocks
   {"kind":"text","text":".."}, {"kind":"rows","rows":[["term","meaning"],..]}, {"kind":"bullets","items":[..]},
@@ -133,10 +134,11 @@ def build_html(spec):
     parts = []
     for i, s in enumerate(slides, 1):
         if i == 1:
-            parts.append(f'<section class="slide"><div class="top"><span class="lg">{icon_svg(52)}{html.escape(spec["label"])}</span><span>01 / {total:02d}</span></div>'
+            card = spec.get('card')
+            parts.append(f'<section class="slide"><div class="top"><span class="lg">{icon_svg(52)}{html.escape(spec["label"])}</span><span>{"" if card else f"01 / {total:02d}"}</span></div>'
                          f'<div class="body" style="gap:50px">{body(s, spec)}</div>'
-                         f'<div class="foot"><span>{NAME}</span><span class="sw">Swipe →</span></div>'
-                         f'<div class="bar" style="width:{round(100 / total)}%"></div></section>')
+                         f'<div class="foot"><span>{NAME}</span><span class="sw">{"" if card else "Swipe →"}</span></div>'
+                         f'{"" if card else f"""<div class="bar" style="width:{round(100 / total)}%"></div>"""}</section>')
         else:
             pg = s['type'] == 'page'
             parts.append(f'<section class="slide l{" pg" if pg else ""}">{chrome(i, total, s.get("label", spec["label"]))}<div class="body" style="gap:44px">{body(s, spec)}</div></section>')

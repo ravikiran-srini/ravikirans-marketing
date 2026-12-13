@@ -1,6 +1,6 @@
 # Social posting chain and analytics
 
-Part of the website handoff (`README.md` in this folder is the hub). Last updated 6 Dec 2026.
+Part of the website handoff (`README.md` in this folder is the hub). Last updated 13 Dec 2026.
 
 ## The daily chain (fully automatic, no manual step)
 1. 07:37 IST, morning build (scheduled task, rules in `../tools/NIGHTLY.md`): picks today's item (posting days Mon, Tue, Thu, Sat), builds the 10-page carousel PDF and the cover PNG, saves both in `carousels/` in this public repo, writes `today.json` and `plan.csv`, and on `category` and `post` days appends a line to `library.json`.
@@ -35,12 +35,12 @@ Findings:
 5. Post time 19:00 IST not tested against the audience's location (Top demographics not read).
 Web guidance (2026 articles from SocialPilot, Metricool, Sendible and others, not LinkedIn itself): documents and carousels are still favoured; the first 60 to 90 minutes, dwell time, saves and real comments weigh most; links in the first comment are fine; Page reshares carry little reach.
 
-Proposals (waiting for his choice; nothing changed in `../tools/NIGHTLY.md`, Make or the site):
-- a. Favour his core topics (Azure, Fabric, Power BI, data) in the category rotation; other vendors 1 in 4.
-- b. New post style: one personal line, a question every learner can answer, no news-bulletin tone.
-- c. Add a plain text or learner-success post type between carousels.
-- d. Read Top demographics and test a different post time.
-- e. He replies to comments in the first hour (his call, manual).
-- f. Judge posts by impressions, saves and comments from others, not by reactions; review after 3 weeks.
+Proposals (my recommendation given 13 Dec 2026 in the Claude Code session "LinkedIn reach"; waiting for his choice; nothing changed in `../tools/NIGHTLY.md`, Make or the site):
+- a. Favour his core topics (Azure, Fabric, Power BI, data) in the category rotation; other vendors 1 in 4. Recommend YES: 3 of every 4 category posts from the Microsoft family, the 4th any other vendor. Change: `../tools/NIGHTLY.md` step 2, one line.
+- b. New post style: one personal line, a question every learner can answer, no news-bulletin tone. Recommend YES, the biggest cheap lever. The personal line must come from facts on his site (his courses, guides, what the guide fixes), never an invented story. Change: `../tools/NIGHTLY.md` step 5, a few words.
+- c. Add a plain text or learner-success post type between carousels. Recommend NOT IN THE JOB NOW: learner stories need real input from him, the job cannot invent them. He can add one as a `plan.csv` row (like `page`) when he has one; revisit at the 21 Dec review of paused types.
+- d. Read Top demographics and test a different post time. Recommend YES, read first (built-in browser, his LinkedIn sign-in), then decide the time. A time change is a Make schedule change, not a `../tools/NIGHTLY.md` change.
+- e. He replies to comments in the first hour (his call, manual). Recommend YES; optional reminder later.
+- f. Judge posts by impressions, saves and comments from others, not by reactions; review after 3 weeks. Recommend YES, with LinkedIn's own analytics as the measure; review about 3 Jan 2027 (3 weeks after the first changed post).
 - Still pending: the 7 Dec Zernio vs LinkedIn comparison (not run; needs the desktop app connected).
 - Website pages as posts: Mon 14 and Tue 15 Dec are `page` posts (see the hub decisions log, 13 Dec).

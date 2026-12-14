@@ -1,13 +1,13 @@
 {
- "date": "2026-12-12",
- "type": "category",
- "title": "Google Cloud exams in 2026: certification and IAM guide",
- "url": "https://ravikirans.com/category/gcp/",
- "pdf_url": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-12-gcp.pdf",
- "image_url": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-12-gcp-cover.png",
- "post": "Owner, Editor and Viewer are now legacy basic roles in Google Cloud IAM.\n\nThe newer names are Reader, Writer and Admin, and Google is updating its exam guides for products announced at Next 26. I made this guide for anyone choosing or preparing for a Google Cloud certification.\n\nInside this 10-page guide:\n- The 15 current exams across Foundational, Associate and Professional\n- Fees of $99, $125 and $200, and retake waits of 14, 60 and 365 days\n- Why access granted on a folder cannot be taken away on a project\n- Why you cannot create a custom role at folder level\n- Compute Engine, GKE, Cloud Run and five databases, matched to the deciding word in a question\n- Minimum storage of 30, 90 and 365 days for Nearline, Coldline and Archive\n\nWhich Google Cloud exam are you planning next?\n\nStudy guides link in the comments.\n\n#GoogleCloud #CloudCertification",
- "comment": "Tip: on IAM questions, pick the narrowest predefined role that does the task. Google advises against basic roles in production unless there is no alternative.\n\nFree study guides: https://ravikirans.com/category/gcp/\nFree PDF: https://ravikirans.com/revision-library/2026-12-12-gcp/",
- "facebook": "Planning a Google Cloud certification? I put together a 10-page guide to the exams as they stand now. It covers which of the 15 exams to take first, the fees, retake waits and renewal options, how IAM access flows down the resource hierarchy, and how to pick the right compute, database and storage class on exam questions. The full guide is a free PDF.\n\nhttps://ravikirans.com/revision-library/2026-12-12-gcp/\n\n#GoogleCloud #CloudCertification #GCP",
- "x": "Owner, Editor and Viewer are now legacy roles in Google Cloud IAM. My free 10-page Google Cloud exam guide: https://ravikirans.com/revision-library/2026-12-12-gcp/ #GoogleCloud #GCP #CloudCertification",
- "page_text": "Free 10-page guide to the Google Cloud certification exams and IAM in 2026. https://ravikirans.com/revision-library/2026-12-12-gcp/"
+ "date": "2026-12-14",
+ "type": "page",
+ "title": "IT Certification Retirements 2026-2027: Last Exam Days by Vendor",
+ "url": "https://ravikirans.com/certification-retirements/",
+ "pdf_url": "",
+ "image_url": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-14-certification-retirements-cover.png",
+ "post": "Two exams have their last day this month: CySA+ CS0-003 and AWS ANS-C01.\n\nCompTIA CySA+ CS0-003 retires in English on 22 December, and AWS Advanced Networking Specialty closes on 31 December. Microsoft AZ-400 follows on 1 February 2027.\n\nI keep a page that tracks retirements from 16 vendors: the last exam day, the replacement exam and the official source, soonest first. It is updated daily.\n\nIs any exam on your plan close to its last day?\n\nLink in the comments.\n\n#ITCertification #CareerGrowth",
+ "comment": "Tip: compare the last exam day with your test date, not your study plan. Leave room for a retake before the cutoff, and confirm the date on the vendor page before you pay.\n\nSee the page: https://ravikirans.com/certification-retirements/",
+ "facebook": "Planning to book a certification exam soon? Check the date first. I keep a page that lists the last exam days of retiring IT certifications from 16 vendors, including AWS, Microsoft, Cisco and CompTIA. It shows what retires next, soonest first, the replacement exam where there is one, and the official source for each date. For example, CySA+ CS0-003 retires on 22 December 2026 and AZ-400 on 1 February 2027.\n\nhttps://ravikirans.com/certification-retirements/\n\n#ITCertification #CompTIA #Microsoft",
+ "x": "CySA+ CS0-003 retires 22 Dec. AWS ANS-C01 on 31 Dec. Check before you book: https://ravikirans.com/certification-retirements/ #ITCertification #AWS #CompTIA",
+ "page_text": "Last exam days and replacements for retiring IT certifications from 16 vendors, updated daily. https://ravikirans.com/certification-retirements/"
 }

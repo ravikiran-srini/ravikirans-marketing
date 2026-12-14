@@ -25,6 +25,7 @@ The daily job follows `tools/NIGHTLY.md`; Make publishes `today.json` at 7 PM IS
 8. Put each fact in one file only; replace outdated lines instead of stacking notes at the end of a file.
 
 ## Index
+- `CLAUDE.md`: Claude Code rules for every session in this repo (token efficiency; added 14 Dec 2026 by the website chat on Ravikiran's request).
 - `CROSS-CHAT.md`: shared systems (who owns which snippet, plugin or data) and open items needing both chats.
 - `website/README.md`: HUB of the website chat: rules, new-chat prompt, job state, scheduled checks, open items, decisions log. Its index points to:
   - `website/revision-library.md`: Revision Library design, snippets, email gate, tests, open rules.

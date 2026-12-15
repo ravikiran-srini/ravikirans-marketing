@@ -40,3 +40,17 @@ cisco,Cisco,3,yes
 isaca,ISACA,3,yes
 isc2,ISC2,3,yes
 zscaler,Zscaler,3,yes
+101-blockchains,101 Blockchains,1,no
+adobe,Adobe,6,yes
+astronomer,Astronomer,2,no
+check-point,Check Point,3,yes
+dbt-labs,dbt Labs,2,no
+docker,Docker,1,no
+fortinet,Fortinet,3,yes
+juniper-networks,Juniper Networks,1,no
+linux-foundation,Linux Foundation,29,yes
+microservices,Microservices,0,no
+microsoft,Microsoft,79,yes
+neo4j,Neo4j,1,no
+nodejs,Node.js,0,no
+tcm-security,TCM Security,13,yes

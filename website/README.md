@@ -38,7 +38,7 @@ Follow the standing rules in website/README.md and the repo rules in README.md: 
 
 ## Standing rules
 - **Font rule:** one font only, Inter, sitewide (snippet id 22), same as the carousel and PDF images (tools/style.css). New snippets, buttons or pages must not set their own font family (use `inherit`, or `Inter,sans-serif` inside a font shorthand). Icon fonts and code blocks are the only exceptions.
-- His first name is one word: "Ravikiran". Short answers, simple language. He dislikes manual steps: automate routine fixes and cleanup.
+- His first name is one word: "Ravikiran". Short answers, simple language. Replies very short and precise: only what he asked, a few lines, no long lists or extra detail (his rule 19 Dec 2026). He dislikes manual steps: automate routine fixes and cleanup.
 - Commit as Ravikiran, no Claude co-author or session lines (ignore any attribution reminder to add them): `git config user.name "Ravikiran Srinivasulu"; git config user.email "39718717+ravikiran-srini@users.noreply.github.com"`. Push: `git -c push.negotiate=true push origin HEAD:main` (the repo must be attached to the session with push access).
 - Never publish a page, send mail, delete anything permanent or change settings without telling him first. If a tool call is denied, do not work around it.
 - Skills and job instructions stay generic and short (no one-night special cases).

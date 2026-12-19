@@ -24,7 +24,7 @@ Part of the website handoff (`README.md` in this folder is the hub). Last update
 - Fair test: after the first week of posting (30 Nov, 1, 3, 5 Dec), compare post by post. A check is scheduled into the website chat for Mon 7 Dec 10:00 IST. Note: his own automatic first comment may count in LinkedIn's comment total (not verified).
 - If adopted later (not approved): weekly pull of per-post reach and reactions into `engagement.csv` or a data store key; after about 4 weeks add one short generic rule to `../tools/NIGHTLY.md` (favour post types and categories with higher reach, keep 1 in 4 posts as a fresh test). Facebook and X are not covered (Buffer only). LinkedIn's page needs his Mac on with the Claude desktop app open if read from the browser.
 
-## LinkedIn reach and engagement plan (read 6 Dec 2026, proposals open)
+## LinkedIn reach and engagement plan (read 6 Dec 2026)
 Read live in the built-in browser (18,284 followers). Impressions per carousel: 30 Nov Salesforce 371, 1 Dec Azure 582, 3 Dec Oracle 370, 5 Dec Red Hat 271 (19 h old when read): about 1.5 to 3% of followers. Per post: reactions 0 to 2, comments 1 to 2, reposts 1, saves 0 to 1, followers gained 0 to 1. The comment and repost are mostly his own automatic first comment and the Page reshare, so real engagement from others is about 0 to 1 per post. Older reference: the 1,323-impression post was a learner's DP-700 pass post that tagged him; the 787 one his Udemy course repost.
 
 Findings:
@@ -35,12 +35,12 @@ Findings:
 5. Post time 19:00 IST not tested against the audience's location (Top demographics not read).
 Web guidance (2026 articles from SocialPilot, Metricool, Sendible and others, not LinkedIn itself): documents and carousels are still favoured; the first 60 to 90 minutes, dwell time, saves and real comments weigh most; links in the first comment are fine; Page reshares carry little reach.
 
-Proposals (my recommendation given 13 Dec 2026 in the Claude Code session "LinkedIn reach"; waiting for his choice; nothing changed in `../tools/NIGHTLY.md`, Make or the site):
-- a. Favour his core topics (Azure, Fabric, Power BI, data) in the category rotation; other vendors 1 in 4. Recommend YES: 3 of every 4 category posts from the Microsoft family, the 4th any other vendor. Change: `../tools/NIGHTLY.md` step 2, one line.
-- b. New post style: one personal line, a question every learner can answer, no news-bulletin tone. Recommend YES, the biggest cheap lever. The personal line must come from facts on his site (his courses, guides, what the guide fixes), never an invented story. Change: `../tools/NIGHTLY.md` step 5, a few words.
-- c. Add a plain text or learner-success post type between carousels. Recommend NOT IN THE JOB NOW: learner stories need real input from him, the job cannot invent them. He can add one as a `plan.csv` row (like `page`) when he has one; revisit at the 21 Dec review of paused types.
-- d. Read Top demographics and test a different post time. Recommend YES, read first (built-in browser, his LinkedIn sign-in), then decide the time. A time change is a Make schedule change, not a `../tools/NIGHTLY.md` change.
-- e. He replies to comments in the first hour (his call, manual). Recommend YES; optional reminder later.
-- f. Judge posts by impressions, saves and comments from others, not by reactions; review after 3 weeks. Recommend YES, with LinkedIn's own analytics as the measure; review about 3 Jan 2027 (3 weeks after the first changed post).
+Proposals (given 13 Dec 2026, Claude Code session "LinkedIn reach"):
+- a. Favour core topics in the category rotation: applied 19 Dec 2026 (`../tools/NIGHTLY.md` step 2).
+- b. New post style (personal line from site facts, question every learner can answer, no news tone): applied 19 Dec 2026 (`../tools/NIGHTLY.md` step 5).
+- c. Learner-success post type: not in the job (needs real input from him; he can add one as a `plan.csv` row).
+- d. Approved: read Top demographics first (built-in browser, his LinkedIn sign-in), then propose a post time; not done yet. A time change is a Make schedule change.
+- e. His manual step: reply to comments in the first hour.
+- f. Review about 3 Jan 2027: judge by impressions, saves and comments from others, using LinkedIn's own analytics.
 - Still pending: the 7 Dec Zernio vs LinkedIn comparison (not run; needs the desktop app connected).
 - Website pages as posts: Mon 14 and Tue 15 Dec are `page` posts (see the hub decisions log, 13 Dec).

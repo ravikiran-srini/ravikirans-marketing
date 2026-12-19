@@ -98,6 +98,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-17-microsoft.pdf",
    "summary": "A map of Microsoft exams after the 2026 changes: which exams retired and the successor to study, from AZ-204 to AI-200 and AZ-500 to SC-500, the brand-new AB and AI exams, how codes and expert prerequisites work, exam time, the 700 pass mark, Learn access, retakes and free yearly renewal. Ends with a one-page revision list.",
    "guide_url": "https://ravikirans.com/category/microsoft/"
+  },
+  {
+   "slug": "2026-12-19-linux-foundation",
+   "title": "Linux Foundation exams: rules, formats, LFCS tasks and associates",
+   "category": "Linux Foundation",
+   "category_slug": "linux-foundation",
+   "date": "2026-12-19",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-19-linux-foundation-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-19-linux-foundation.pdf",
+   "summary": "A guide to Linux Foundation exams: the rules they share, from 12-month eligibility and the included retake to 2-year validity, task exams versus multiple choice, which exam fits your job, LFCS domains, commands and the 67% pass mark, exam environment habits, the largest domain of each associate exam, and a revision list.",
+   "guide_url": "https://ravikirans.com/category/linux-foundation/"
   }
  ]
 }

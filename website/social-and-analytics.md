@@ -12,7 +12,7 @@ Part of the website handoff (`README.md` in this folder is the hub). Last update
 - The Revision Library has PDFs only for category and post days (courses, books and videos have none).
 
 ## Data store 262859 (Make)
-- Key `ytfeed`: the channel's latest uploads (RSS), used by the morning job to find videos to promote. No view counts, so videos are chosen by least recently posted, not most viewed (he once asked for most viewed; not built, would need a way to read views).
+- Key `ytfeed`: the channel's latest uploads (RSS), fallback for the morning job, which reads the channel RSS directly each day (tools/NIGHTLY.md). No view counts, so videos are chosen by least recently posted, not most viewed (he once asked for most viewed; not built, would need a way to read views).
 - Key `traffic`: Google Search Console clicks per blog post (from the Traffic tab of his sheet, written by his other autopilot). Used only on `post` days (when every category, course, book and video has been posted once): the highest-traffic post not yet posted.
 - Make 8753316 refreshes both weekly, Mondays 06:30 IST.
 

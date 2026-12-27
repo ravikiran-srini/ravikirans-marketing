@@ -1,6 +1,6 @@
 # Morning job
 
-Runs every day at 07:37 IST, plus a midday check at 12:37 IST (see Midday check). Prepares today's LinkedIn post (published by Make at 7 PM IST). Nothing here is fixed: it follows the current lists, so new categories, courses, books and videos are picked up automatically.
+Runs every day at 07:37 IST, plus a midday check at 12:37 IST: a run that starts after 12:00 IST (Asia/Kolkata) does only the Midday check below and skips everything else. Prepares today's LinkedIn post (published by Make at 7 PM IST). Nothing here is fixed: it follows the current lists, so new categories, courses, books and videos are picked up automatically.
 
 ## Steps
 1. **Refresh lists.** Add anything new, never remove or reorder existing rows.

@@ -109,6 +109,21 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-19-linux-foundation.pdf",
    "summary": "A guide to Linux Foundation exams: the rules they share, from 12-month eligibility and the included retake to 2-year validity, task exams versus multiple choice, which exam fits your job, LFCS domains, commands and the 67% pass mark, exam environment habits, the largest domain of each associate exam, and a revision list.",
    "guide_url": "https://ravikirans.com/category/linux-foundation/"
+  },
+  {
+   "slug": "2026-12-28-ab-650-vs-ms-102",
+   "title": "MS-102 vs AB-650: what changed for Microsoft 365 admins",
+   "category": "Microsoft 365",
+   "category_slug": "microsoft-365-certification",
+   "date": "2026-12-28",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-28-ab-650-vs-ms-102-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-28-ab-650-vs-ms-102.pdf",
+   "summary": "What changed from MS-102 to AB-650: retirement and beta dates, the new associate certification, four skill areas becoming three with governance at 40-45% and AI at 35-40%, what carries over, what is no longer listed, Purview and workload changes, Copilot setup, agents with Entra Agent ID and Agent 365, and a revision list.",
+   "guide_url": "https://learn.microsoft.com/en-us/credentials/certifications/resources/study-guides/ab-650",
+   "exams": [
+    "MS-102",
+    "AB-650"
+   ]
   }
  ]
 }

@@ -124,6 +124,21 @@
     "MS-102",
     "AB-650"
    ]
+  },
+  {
+   "slug": "2026-12-29-ges-c02-vs-ges-c03",
+   "title": "GES-C02 vs GES-C03: what changed in SnowPro Specialty: Gen AI",
+   "category": "Snowflake",
+   "category_slug": "snowflake",
+   "date": "2026-12-29",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-29-ges-c02-vs-ges-c03-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-29-ges-c02-vs-ges-c03.pdf",
+   "summary": "What changed from GES-C02 to GES-C03 for SnowPro Specialty: Gen AI: which exam to take and the key dates, four old domains against four new ones with weights, the new agents domain at 23%, model lifecycle and pipelines, CoWork and CoCo, Cortex AI Guardrails, AI Cost Controls, what is no longer listed, moved topics and a revision list.",
+   "guide_url": "https://ravikirans.com/ges-c02-vs-ges-c03/",
+   "exams": [
+    "GES-C02",
+    "GES-C03"
+   ]
   }
  ]
 }

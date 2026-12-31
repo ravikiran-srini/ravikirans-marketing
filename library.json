@@ -139,6 +139,17 @@
     "GES-C02",
     "GES-C03"
    ]
+  },
+  {
+   "slug": "2026-12-31-microsoft-ai-certification",
+   "title": "Microsoft AI exams in 2026: which to take and how they connect",
+   "category": "Microsoft AI",
+   "category_slug": "microsoft-ai-certification",
+   "date": "2026-12-31",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-31-microsoft-ai-certification-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-31-microsoft-ai-certification.pdf",
+   "summary": "A map of the current Microsoft AI certification exams in 2026: who each exam is for, from AI-901 to AB-100, AI-901 concepts and Foundry work, AB-730 and AB-731 domains with weights, AI-103 and AI-300 skills from agents to MLOps, the associate prerequisites for AI-500 and AB-100, the free yearly renewal and retake rules, and a one-minute path chooser.",
+   "guide_url": "https://ravikirans.com/category/microsoft-ai-certification/"
   }
  ]
 }

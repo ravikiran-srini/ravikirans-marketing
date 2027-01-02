@@ -150,6 +150,17 @@
    "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2026-12-31-microsoft-ai-certification.pdf",
    "summary": "A map of the current Microsoft AI certification exams in 2026: who each exam is for, from AI-901 to AB-100, AI-901 concepts and Foundry work, AB-730 and AB-731 domains with weights, AI-103 and AI-300 skills from agents to MLOps, the associate prerequisites for AI-500 and AB-100, the free yearly renewal and retake rules, and a one-minute path chooser.",
    "guide_url": "https://ravikirans.com/category/microsoft-ai-certification/"
+  },
+  {
+   "slug": "2027-01-02-microsoft-security",
+   "title": "Microsoft Security exams in 2027: which to take and what each tests",
+   "category": "Microsoft Security",
+   "category_slug": "microsoft-security",
+   "date": "2027-01-02",
+   "cover": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2027-01-02-microsoft-security-cover.png",
+   "pdf": "https://raw.githubusercontent.com/ravikiran-srini/ravikirans-marketing/main/carousels/2027-01-02-microsoft-security.pdf",
+   "summary": "A map of the six current Microsoft Security exams in 2027: the job each proves, from SC-900 to SC-100, SC-900 domains and service pairs, SC-300 identity weights, a KQL hunting query for SC-200, SC-401 labels, DLP and retention, what SC-500 adds after the AZ-500 retirement, SC-100 frameworks, and a revision list of renewal and retake rules.",
+   "guide_url": "https://ravikirans.com/category/microsoft-security/"
   }
  ]
 }
